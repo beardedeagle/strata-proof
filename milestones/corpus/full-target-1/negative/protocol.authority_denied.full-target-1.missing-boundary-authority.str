@@ -1,0 +1,3 @@
+module full_target_1_protocol_missing_boundary_authority;
+
+protocol WorkerProtocol;

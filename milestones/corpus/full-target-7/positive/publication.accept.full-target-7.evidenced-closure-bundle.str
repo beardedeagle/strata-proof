@@ -1,0 +1,7 @@
+module full_target_7_publication_accept_full_target_7_evidenced_closure_bundle_str;
+
+record PublicationBundle { claim_label: String, artifact_set: String, requires_provenance: Bool, requires_attestation: Bool, requires_source_runtime: Bool, requires_exact_publication_artifacts: Bool };
+record EvidenceIndex;
+record RedactionPolicy;
+record PublicationFailure { failure_kind: String, evidence_key: String, milestone: String, artifact: String, tamper_field: String, non_claim: String, redaction_class: String, expected_milestone_count: U64, observed_milestone_count: U64, run_result_checks_present: Bool, metric_payload_hash: String, oracle_results_hash: String, redaction_probe: String, source_runtime_execution_closure_hash: String, includes_required_non_claim: Bool, material_hash: String };
+fn publish_full_target(index: EvidenceIndex, policy: RedactionPolicy) -> PublicationBundle ! [] ~ [panic] @det { return PublicationBundle { claim_label: "full target", artifact_set: "full-target-1..7", requires_provenance: true, requires_attestation: true, requires_source_runtime: true, requires_exact_publication_artifacts: true }; }

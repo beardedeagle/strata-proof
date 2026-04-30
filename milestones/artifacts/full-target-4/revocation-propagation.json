@@ -1,0 +1,7 @@
+{
+  "schema_id": "strata.revocation_propagation.full-target-4.v1",
+  "mode": "full-target.causal-revocation-v1",
+  "observed_boundaries": ["NodeOne", "NodeTwo"],
+  "future_use_rejected": true,
+  "propagation_without_evidence_rejected": true
+}

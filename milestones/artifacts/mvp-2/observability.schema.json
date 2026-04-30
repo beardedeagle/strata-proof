@@ -1,0 +1,10 @@
+{
+  "schema_id": "strata.mvp_2.observability_schema.v1",
+  "required_event_fields": ["event"],
+  "conditional_required_event_fields": {
+    "heartbeat": ["event", "profile", "peer"],
+    "partition": ["event", "failure_class", "observed_by"],
+    "distributed_supervision": ["event", "remote_child", "partition_visible", "reconciliation_required"]
+  },
+  "typed_partition_failures": true
+}

@@ -1,0 +1,123 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Strata",
+  "scopeName": "source.str",
+  "fileTypes": [
+    "str"
+  ],
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#determinism"
+    },
+    {
+      "include": "#attributes"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#effects"
+    },
+    {
+      "include": "#may-behaviors"
+    },
+    {
+      "include": "#types"
+    },
+    {
+      "include": "#numbers"
+    }
+  ],
+  "repository": {
+    "attributes": {
+      "patterns": [
+        {
+          "name": "storage.modifier.attribute.str",
+          "match": "@[A-Za-z_][A-Za-z0-9_]*(?:\\([^)]*\\))?"
+        }
+      ]
+    },
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.str",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.str",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "effects": {
+      "patterns": [
+        {
+          "name": "support.constant.effect.str",
+          "match": "\\b(mut|alloc|send|spawn)\\b"
+        }
+      ]
+    },
+    "may-behaviors": {
+      "patterns": [
+        {
+          "name": "support.constant.may-behavior.str",
+          "match": "\\b(panic)\\b"
+        }
+      ]
+    },
+    "determinism": {
+      "patterns": [
+        {
+          "name": "storage.modifier.determinism.str",
+          "match": "@\\b(pure|det|nondet)\\b"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.str",
+          "match": "\\b(module|import|record|enum|fn|proc|security|type|ifc|pc|mailbox|bounded|return)\\b"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.integer.str",
+          "match": "\\b[0-9]+\\b"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.str",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.str",
+              "match": "\\\\."
+            }
+          ]
+        }
+      ]
+    },
+    "types": {
+      "patterns": [
+        {
+          "name": "entity.name.type.str",
+          "match": "\\b[A-Z][A-Za-z0-9_]*\\b"
+        }
+      ]
+    }
+  }
+}

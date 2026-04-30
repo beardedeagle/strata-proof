@@ -1,0 +1,7 @@
+{
+  "schema_id": "strata.mvp_0.transport_auth.v1",
+  "status": "verified",
+  "result": "accepted",
+  "profile": "mantle.transport.strict.mtls-local.v1",
+  "reason": "none"
+}

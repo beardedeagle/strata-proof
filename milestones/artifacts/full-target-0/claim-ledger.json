@@ -1,0 +1,145 @@
+{
+  "schema_id": "strata.full_target_0.claim_ledger.v1",
+  "milestone": "full-target-0",
+  "artifact_kind": "claim_ledger",
+  "status": "scoping_only",
+  "current_public_claim": "mvp",
+  "current_implementation_label": "MVP single-cluster implementation",
+  "current_claim_scope": "single_cluster_admitted_subset",
+  "public_claim_after_full_target_0": "mvp",
+  "full_target_claim_available": false,
+  "full_target_claim_first_available_at": "full-target-7",
+  "current_evidence": [
+    "milestones/artifacts/mvp-4/run-result.json",
+    "milestones/artifacts/mvp-4/publication.json",
+    "milestones/reports/mvp-4/conformance-closure.md"
+  ],
+  "claim_families": [
+    {
+      "id": "core_integrity_claims",
+      "current_status": "implemented_for_mvp_admitted_subset",
+      "evidence": [
+        "milestones/artifacts/prototype-7/run-result.json",
+        "milestones/artifacts/mvp-4/run-result.json"
+      ],
+      "next_owner": "full-target-2",
+      "full_target_delta": "broaden artifact, policy, repository, semantic, provenance, attestation, publication, and runtime admission coverage"
+    },
+    {
+      "id": "confidentiality_claims",
+      "current_status": "implemented_for_mvp_admitted_subset",
+      "evidence": [
+        "milestones/artifacts/prototype-4/run-result.json",
+        "milestones/artifacts/mvp-3/run-result.json"
+      ],
+      "next_owner": "full-target-4",
+      "full_target_delta": "broaden IFC lattice, policy, archive, component, node, and cluster-boundary evidence"
+    },
+    {
+      "id": "side_channel_claims",
+      "current_status": "implemented_for_mvp_admitted_subset",
+      "evidence": [
+        "milestones/artifacts/prototype-5/run-result.json",
+        "milestones/artifacts/mvp-3/backend-model.json"
+      ],
+      "next_owner": "full-target-4",
+      "full_target_delta": "broaden checked backend evidence while preserving explicit non-claims for network timing"
+    },
+    {
+      "id": "revocable_authority_claims",
+      "current_status": "implemented_for_mvp_admitted_subset",
+      "evidence": [
+        "milestones/artifacts/prototype-6/revocation.state-transition.local.future-use-denied.json",
+        "milestones/artifacts/mvp-3/revocation.state-transition.cluster.future-use-denied.json"
+      ],
+      "next_owner": "full-target-4",
+      "full_target_delta": "broaden lease modes, propagation evidence, causal observability, and partition behavior"
+    },
+    {
+      "id": "distributed_trust_claims",
+      "current_status": "implemented_for_mvp_admitted_subset",
+      "evidence": [
+        "milestones/artifacts/mvp-0/run-result.json",
+        "milestones/artifacts/mvp-1/run-result.json",
+        "milestones/artifacts/mvp-2/run-result.json"
+      ],
+      "next_owner": "full-target-3",
+      "full_target_delta": "broaden transport, membership, heartbeat, partition, repository, causality, wire-format, supervision, and reconciliation evidence"
+    },
+    {
+      "id": "upgrade_claims",
+      "current_status": "rejected_in_mvp",
+      "evidence": [
+        "milestones/artifacts/mvp-4/publication.json"
+      ],
+      "next_owner": "full-target-5",
+      "full_target_delta": "admit one narrow strata.upgrade.v1 path only after type, policy, repository, migration, and runtime evidence exists"
+    },
+    {
+      "id": "federation_claims",
+      "current_status": "rejected_in_mvp",
+      "evidence": [
+        "milestones/artifacts/mvp-4/publication.json"
+      ],
+      "next_owner": "full-target-6",
+      "full_target_delta": "admit one narrow strata.dist.federation.v1 path only after cross-cluster policy, authority, IFC, revocation, transport, and failure evidence exists"
+    },
+    {
+      "id": "performance_claims",
+      "current_status": "not_in_claim",
+      "evidence": [
+        "milestones/artifacts/mvp-4/publication.json"
+      ],
+      "next_owner": "full-target-7",
+      "full_target_delta": "publish only measured performance envelopes and harness-derived metrics that reproduce from closure evidence"
+    }
+  ],
+  "milestone_claim_deltas": [
+    {
+      "milestone": "full-target-0",
+      "public_claim_delta": "none",
+      "allowed_delta": "claim ledger, gap map, scope lock, reports, and harness checks only"
+    },
+    {
+      "milestone": "full-target-1",
+      "public_claim_delta": "none",
+      "allowed_delta": "source admission and rejection evidence for first real distributed syntax, protocols, ports, and components"
+    },
+    {
+      "milestone": "full-target-2",
+      "public_claim_delta": "none",
+      "allowed_delta": "artifact, policy, repository, semantic, provenance, and attestation substrate broadening"
+    },
+    {
+      "milestone": "full-target-3",
+      "public_claim_delta": "none",
+      "allowed_delta": "Mantle runtime profile breadth, richer single-cluster distributed behavior, and observability"
+    },
+    {
+      "milestone": "full-target-4",
+      "public_claim_delta": "none",
+      "allowed_delta": "broader IFC, constant-time, revocation, lease, and security-profile evidence"
+    },
+    {
+      "milestone": "full-target-5",
+      "public_claim_delta": "none",
+      "allowed_delta": "narrow upgrade and migration profile evidence"
+    },
+    {
+      "milestone": "full-target-6",
+      "public_claim_delta": "none",
+      "allowed_delta": "narrow federation and cross-cluster evidence"
+    },
+    {
+      "milestone": "full-target-7",
+      "public_claim_delta": "full target may be published only if all earlier full-target milestones close",
+      "allowed_delta": "closure bundle, non-claims, redaction, publication, and final evidence index"
+    }
+  ],
+  "publication_guardrails": [
+    "The public claim remains mvp after full-target-0.",
+    "No full-target claim may be published before full-target-7 closes.",
+    "Publication language must not exceed the feature declaration.",
+    "Unsupported surfaces must remain rejected or not in claim until their owner milestone supplies evidence."
+  ]
+}

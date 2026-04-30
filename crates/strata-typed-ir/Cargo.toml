@@ -1,0 +1,10 @@
+[package]
+name = "strata-typed-ir"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+strata-ast.workspace = true
+strata-diagnostics.workspace = true

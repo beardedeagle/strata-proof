@@ -1,0 +1,5 @@
+{
+  "schema_id": "strata.component_composition.full-target-2.v1",
+  "components": ["WorkerComponent exports WorkerPort"],
+  "all_exports_resolved": true
+}

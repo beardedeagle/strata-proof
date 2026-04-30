@@ -1,0 +1,16 @@
+module full_target_2_protocol_feature_declaration_mismatch_full_target_2_protocol_manifest_mismatch_str;
+
+security ifc;
+record Worker;
+record ArtifactIdentity;
+record Evidence;
+record Failure;
+record PolicyTicket;
+
+remote worker: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>> artifact ArtifactIdentity;
+protocol WorkerProtocol requires Cap<ProtocolBoundary<Worker>>;
+port WorkerPort protocol WorkerProtocol requires Cap<PortConnect<Worker>>;
+component WorkerComponent exports WorkerPort requires Cap<ComponentExport<Worker>>;
+protocol DriftedProtocol requires Cap<ProtocolBoundary<Worker>>;
+port DriftedPort protocol DriftedProtocol requires Cap<PortConnect<Worker>>;
+fn protocol_manifest_candidate() -> Evidence ! [] ~ [] @det;

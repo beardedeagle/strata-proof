@@ -1,0 +1,9 @@
+{
+  "status": "rejected",
+  "evidence_claim": "revocation_observed_denied",
+  "issuing_node": 1,
+  "acknowledged_by_count": 2,
+  "outstanding_count": 0,
+  "unreachable_count": 0,
+  "future_use_allowed": false
+}

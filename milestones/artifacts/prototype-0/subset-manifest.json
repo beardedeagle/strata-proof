@@ -1,0 +1,56 @@
+{
+  "schema_id": "strata.subset_manifest.prototype-0.v1",
+  "milestone": "prototype-0",
+  "implementation_label": "Prototype-local implementation",
+  "reference_language": "Rust",
+  "source_file_extension": ".str",
+  "source_content_type": "text/x-strata",
+  "hash_subject_format": "scbor-v1",
+  "admitted_top_level_declarations": [
+    "module",
+    "import",
+    "record",
+    "enum",
+    "fn",
+    "proc",
+    "security"
+  ],
+  "admitted_effects": [
+    "mut",
+    "alloc",
+    "send",
+    "spawn"
+  ],
+  "admitted_may_behaviors": [
+    "panic"
+  ],
+  "admitted_determinism_classes": [
+    "pure",
+    "det",
+    "nondet"
+  ],
+  "admitted_security_profiles": [
+    "ifc.local_subset",
+    "ct.checked.local_subset",
+    "revocation.local_subset"
+  ],
+  "admitted_runtime_surfaces": [
+    "local_process_execution",
+    "bounded_mailboxes",
+    "local_send",
+    "local_spawn",
+    "local_supervision_baseline"
+  ],
+  "rejected_surfaces": [
+    "remote_send",
+    "remote_spawn",
+    "cluster_membership",
+    "heartbeat",
+    "partition_detection",
+    "protocol",
+    "component",
+    "extern",
+    "ffi",
+    "constant_time_trusted"
+  ]
+}

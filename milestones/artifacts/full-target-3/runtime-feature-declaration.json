@@ -1,0 +1,10 @@
+{
+  "schema_id": "mantle.runtime_feature_declaration.full-target-3.v1",
+  "implementation_label": "Full-target single-cluster implementation",
+  "remote_support": true,
+  "transport_profile": "mantle.transport.strict.mtls-local.v1",
+  "heartbeat_profile": "mantle.heartbeat.observed-causal.v1",
+  "partition_profile": "mantle.partition.per_pair.reconciliation.v1",
+  "revocation_mode": "full-target.causal-revocation-v1",
+  "run_result_hash_sha384": "8184e4a21d12788b48119d0f897f709e4beed9203dd8e89feb9a279af5341ff11fa1bc14cc1dc188d617ab4aeb0dc01f"
+}

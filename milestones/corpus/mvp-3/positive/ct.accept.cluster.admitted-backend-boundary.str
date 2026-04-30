@@ -1,0 +1,10 @@
+module mvp_3_ct_accept_cluster_admitted_backend_boundary;
+
+security ifc;
+
+// mvp-3: ct.accept.cluster.admitted-backend-boundary
+// scenario: remote_ct_boundary(node_2, branchless_payload)
+// expected: admitted-backend-boundary preserved for declared distributed backend model
+record CtBoundaryScenario;
+
+fn admitted_backend_boundary(payload: U64) -> U64 ! [] ~ [] @det @constant_time(checked);

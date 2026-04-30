@@ -1,0 +1,7 @@
+{
+  "schema_id": "strata.eval.metric_payload.full-target.v1",
+  "milestone_count": 7,
+  "total_checks": 75,
+  "failed_checks": 0,
+  "deterministic": true
+}

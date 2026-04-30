@@ -1,0 +1,8 @@
+module mvp_2_partition_runtime_invariant_failed_cluster_silent_timeout;
+
+// mvp-2: partition.runtime_invariant_failed.cluster.silent-timeout-presented-as-success
+// scenario: remote_send_after_silent_timeout(node_2)
+// expected failure: silent-timeout is not accepted as success
+record PartitionScenario;
+
+fn reject_silent_timeout_success() -> U64 ! [send] ~ [] @nondet;

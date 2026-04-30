@@ -1,0 +1,19 @@
+{
+  "schema_id": "strata.full_target_4.run_result.v1",
+  "milestone": "full-target-4",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.full-target.v1",
+  "checks": {
+    "ifc_boundary_accept_success": true,
+    "ct_declared_backend_accept_success": true,
+    "revocation_causal_propagation_success": true,
+    "security_profiles_source_runtime_bound_success": true,
+    "ifc_illegal_transfer_rejection_success": true,
+    "ifc_policy_without_declaration_rejection_success": true,
+    "network_constant_time_claim_rejection_success": true,
+    "attested_ct_without_evidence_rejection_success": true,
+    "secret_dependent_index_rejection_success": true,
+    "future_use_after_revocation_rejection_success": true,
+    "revocation_propagation_without_evidence_rejection_success": true
+  }
+}

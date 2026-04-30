@@ -1,0 +1,7 @@
+module full_target_1_remote_send_missing_authority;
+
+record Worker;
+record WorkerMsg;
+record RemoteFailure;
+
+fn remote_send_without_authority(worker: RemotePid<Worker>, msg: WorkerMsg) -> Result<Unit, RemoteFailure> ! [send] ~ [] @nondet;

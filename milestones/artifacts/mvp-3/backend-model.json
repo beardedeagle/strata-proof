@@ -1,0 +1,6 @@
+{
+  "schema_id": "strata.mvp_3.backend_model.v1",
+  "backend_model": "mvp-local-rust-interpreter-distributed-boundary-v1",
+  "ct_scope": "single_cluster_admitted_boundary",
+  "network_constant_time": false
+}

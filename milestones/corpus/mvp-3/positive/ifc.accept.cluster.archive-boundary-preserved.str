@@ -1,0 +1,10 @@
+module mvp_3_ifc_accept_cluster_archive_boundary_preserved;
+
+security ifc;
+
+// mvp-3: ifc.accept.cluster.archive-boundary-preserved
+// scenario: send_labeled_archive(node_2, label_preserving_payload)
+// expected: label boundary preserved across archive-boundary-preserved remote operation
+record LabeledArchiveScenario;
+
+fn archive_boundary_preserved(value: Labeled<U64, internal, validated>) -> Labeled<U64, secret, validated> ! [] ~ [] @det ifc pc <= (internal, validated);

@@ -1,0 +1,3 @@
+{"event":"semantic_store_rebuild","source_identity":"8b3d14db792aaf14720013ca9d8eb30a3cf48cd6b7929c288f0da9958e2a6db18e4973ffc0ef35557e437f8a16db8f97","typed_ir_hash":"5335c714f668f383bf6e957c81202367809761d295964d667e923f2791faf5942240c67f8e727e89fc09ce2bec9414c3","symbol_count":11}
+{"event":"semantic_query","artifact":"semantic-query-response.json","query_request_hash":"97473c310d95b808b0f60b35b1356abbf6e7c8cd79f96aa5290d46a561b4fa9ea3f9e0e8c9ca376060b66e03f5cfc316","result_count":4}
+{"event":"semantic_edit_application","artifact":"semantic-edit-application.json","expected_delta_hash":"6dcf9f45a008ca00b48f2ba4f22b87f51432220fdc97cab0612d55bea454ebcd7168df9480a58c3d57249bcaa4e7113f","stale_rejected":true}

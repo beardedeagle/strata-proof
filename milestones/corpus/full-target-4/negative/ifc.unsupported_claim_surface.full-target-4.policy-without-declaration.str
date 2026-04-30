@@ -1,0 +1,31 @@
+module full_target_4_ifc_unsupported_claim_surface_full_target_4_policy_without_declaration_str;
+
+record Worker;
+record WorkerMsg;
+record ArtifactIdentity;
+record Evidence;
+record Failure;
+record PolicyTicket;
+record IfcBoundaryRequest { node: U64, archive_boundary_preserved: Bool };
+record CtBackendRequest { node: U64, backend: String };
+record RevocationPropagationRequest { capability_id: U64, acknowledged_node_one: Bool, acknowledged_node_two: Bool };
+record RevocationUseRequest { capability_id: U64 };
+
+proc WorkerProc mailbox bounded(1) {
+    type State = IfcBoundaryRequest;
+    type Msg = WorkerMsg;
+
+    fn init() -> IfcBoundaryRequest ! [] ~ [] @det {
+        return IfcBoundaryRequest { node: 2, archive_boundary_preserved: false };
+    }
+
+    fn step(state: IfcBoundaryRequest, msg: WorkerMsg) -> ProcResult<IfcBoundaryRequest> ! [] ~ [panic] @det {
+        return Continue(IfcBoundaryRequest { node: 2, archive_boundary_preserved: false });
+    }
+}
+
+remote worker: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>> artifact ArtifactIdentity;
+protocol WorkerProtocol requires Cap<ProtocolBoundary<Worker>>;
+port WorkerPort protocol WorkerProtocol requires Cap<PortConnect<Worker>>;
+component WorkerComponent exports WorkerPort requires Cap<ComponentExport<Worker>>;
+fn ifc_policy_without_declaration(value: Labeled<U32, secret, validated>) -> U32 ! [] ~ [] @det { return value; }

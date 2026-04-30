@@ -1,0 +1,30 @@
+{
+  "schema_id": "strata.provenance.prototype-1.v1",
+  "kind": "provenance",
+  "hash_subject_format": "scbor-v1",
+  "subject_name": "mvp-4/single-cluster-closure",
+  "workspace_root": ".",
+  "generator": "prototype-1.trust-substrate",
+  "source_inputs": [
+    "Cargo.lock",
+    "Cargo.toml",
+    "crates/mantle-runtime-local/src/lib.rs",
+    "crates/strata-artifacts/src/lib.rs",
+    "crates/strata-harness/src/bin/mvp0_emit.rs",
+    "crates/strata-harness/src/bin/mvp1_emit.rs",
+    "crates/strata-harness/src/bin/mvp2_emit.rs",
+    "crates/strata-harness/src/bin/mvp3_emit.rs",
+    "crates/strata-harness/src/bin/mvp4_emit.rs",
+    "crates/strata-harness/src/lib.rs",
+    "docs/spec/mantle_v0.12.0_spec.md",
+    "docs/spec/strata_mantle_milestone_matrix_v0.2.0.md",
+    "docs/spec/strata_mantle_prototype_mvp_staging_v0.2.0.md",
+    "milestones/conformance-matrix/mvp-0.md",
+    "milestones/conformance-matrix/mvp-1.md",
+    "milestones/conformance-matrix/mvp-2.md",
+    "milestones/conformance-matrix/mvp-3.md",
+    "milestones/conformance-matrix/mvp-4.md"
+  ],
+  "feature_declaration_hash": "80c4266cc8fca212f04780d7e81763dd260d69afbbfad687fe75888d932b9698ea1e3aad0eadf1f8e78c02d378bddc62",
+  "canonical_hash_sha384": "651f5079684161b73e363e960a015fe03e1d88bf6e476124b22fb27acea37c60e9fca6d7f629a9a0830a3be7f66bcf72"
+}

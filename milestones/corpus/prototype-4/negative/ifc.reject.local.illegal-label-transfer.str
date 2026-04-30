@@ -1,0 +1,5 @@
+module ifc_illegal;
+
+security ifc;
+
+fn leak(secret_value: Labeled<U64, secret, validated>) -> Labeled<U64, public, validated> ! [] ~ [] @det ifc pc <= (internal, validated);

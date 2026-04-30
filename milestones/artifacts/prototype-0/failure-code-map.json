@@ -1,0 +1,50 @@
+{
+  "schema_id": "strata.failure_code_map.prototype-0.v1",
+  "milestone": "prototype-0",
+  "codes": {
+    "unsupported_feature": {
+      "kind": "rejection",
+      "meaning": "surface is outside the admitted prototype-0 implementation subset"
+    },
+    "unsupported_claim_surface": {
+      "kind": "rejection",
+      "meaning": "surface is meaningful in the full spec set but outside the current claim boundary"
+    },
+    "authority_denied": {
+      "kind": "failure",
+      "meaning": "required capability evidence was absent or invalid"
+    },
+    "archive_validation_failed": {
+      "kind": "failure",
+      "meaning": "archive ingress was malformed or invalid before typed access"
+    },
+    "typehash_mismatch": {
+      "kind": "failure",
+      "meaning": "archive boundary type identity did not match the expected type"
+    },
+    "attestation_verification_failed": {
+      "kind": "failure",
+      "meaning": "artifact trust verification did not succeed"
+    },
+    "feature_declaration_mismatch": {
+      "kind": "failure",
+      "meaning": "artifact or run was evaluated against the wrong declared feature set"
+    },
+    "ifc_violation": {
+      "kind": "failure",
+      "meaning": "admitted IFC rule was violated"
+    },
+    "constant_time_violation": {
+      "kind": "failure",
+      "meaning": "admitted checked constant-time rule was violated"
+    },
+    "revocation_observed_denied": {
+      "kind": "failure",
+      "meaning": "future use was denied after revocation was observed"
+    },
+    "runtime_invariant_failed": {
+      "kind": "failure",
+      "meaning": "runtime behavior violated the admitted local runtime contract"
+    }
+  }
+}

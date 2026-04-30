@@ -1,0 +1,33 @@
+module full_target_4_ct_accept_full_target_4_declared_backend_profile_str;
+
+security ifc;
+record Worker;
+record WorkerMsg;
+record ArtifactIdentity;
+record Evidence;
+record Failure;
+record PolicyTicket;
+record IfcBoundaryRequest { node: U64, archive_boundary_preserved: Bool };
+record CtBackendRequest { node: U64, backend: String };
+record RevocationPropagationRequest { capability_id: U64, acknowledged_node_one: Bool, acknowledged_node_two: Bool };
+record RevocationUseRequest { capability_id: U64 };
+
+proc WorkerProc mailbox bounded(1) {
+    type State = CtBackendRequest;
+    type Msg = WorkerMsg;
+
+    fn init() -> CtBackendRequest ! [] ~ [] @det {
+        return CtBackendRequest { node: 2, backend: "full-target-rust-interpreter-profile-v1" };
+    }
+
+    fn step(state: CtBackendRequest, msg: WorkerMsg) -> ProcResult<CtBackendRequest> ! [] ~ [panic] @det {
+        return Continue(CtBackendRequest { node: 2, backend: "full-target-rust-interpreter-profile-v1" });
+    }
+}
+
+remote worker: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>> artifact ArtifactIdentity;
+protocol WorkerProtocol requires Cap<ProtocolBoundary<Worker>>;
+port WorkerPort protocol WorkerProtocol requires Cap<PortConnect<Worker>>;
+component WorkerComponent exports WorkerPort requires Cap<ComponentExport<Worker>>;
+record CtEvidence;
+ct profile strata.ct.attested.v1 backend full-target-rust-interpreter-profile-v1 evidence CtEvidence;

@@ -1,0 +1,3 @@
+module full_target_4_revocation_unsupported_claim_surface_full_target_4_propagating_without_evidence_str;
+
+revocation propagation capability 44 mode full-target.causal-revocation-v1 without evidence;

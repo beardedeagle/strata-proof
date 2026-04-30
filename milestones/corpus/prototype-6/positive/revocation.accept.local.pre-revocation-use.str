@@ -1,0 +1,3 @@
+module revocation_pre_use;
+
+// revocation-mode: prototype.local-future-use-lease-v1

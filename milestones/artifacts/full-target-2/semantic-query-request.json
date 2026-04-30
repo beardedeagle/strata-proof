@@ -1,0 +1,13 @@
+{
+  "component_id": "WorkerComponent",
+  "formatted_source_hash_sha384": "1d581122dcfa33161a58ba293923fc4389f469285587d43dc23308e57af6d26deb8daa1b2774eb1a882a7729ef7cf584",
+  "package_id": "strata.full-target-2.artifact-policy-semantic-substrate",
+  "query_kind": "FindAuthorityPath",
+  "query_parameters_hash": "54cfed764a275c21d68c767a49ecc18f03cd405a614eca31b765d8a8d9153da0ce9755fbe6762f97fefa08be67c73b91",
+  "result_ordering": "canonical.edge_kind.symbol.descriptor",
+  "schema_id": "strata.semantic_query_request.full-target-2.v1",
+  "source_hash_sha384": "8f9c9769fb38432f628a70ba2c1fbc8da94aa38bbf20e11ce556549936fb291b778d5d1e45b60dcc0352ce762db28f2e",
+  "source_identity_sha384": "8b3d14db792aaf14720013ca9d8eb30a3cf48cd6b7929c288f0da9958e2a6db18e4973ffc0ef35557e437f8a16db8f97",
+  "typed_ir_hash_sha384": "5335c714f668f383bf6e957c81202367809761d295964d667e923f2791faf5942240c67f8e727e89fc09ce2bec9414c3",
+  "untruncated_required": true
+}

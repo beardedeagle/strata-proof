@@ -1,0 +1,5 @@
+{"event":"remote_spawn","result":"accepted","artifact_hash":"mvp-1-worker","locality":"remote"}
+{"event":"remote_send","result":"accepted","commit_semantics":"commit_or_return"}
+{"event":"artifact_admission","result":"rejected","failure_class":"artifact_admission_denied","reason":"unsigned_artifact"}
+{"event":"artifact_admission","result":"rejected","failure_class":"artifact_admission_denied","reason":"stale_artifact"}
+{"event":"artifact_admission","result":"rejected","failure_class":"artifact_admission_denied","reason":"policy_denied_artifact"}

@@ -1,0 +1,9 @@
+module mvp_1_remote_spawn_accept_cluster_basic;
+
+// mvp-1: remote-spawn.accept.cluster.basic
+// scenario: let worker = remote_spawn<Worker>(node_2, pre_shared_artifact)
+// expected: RemotePid<P> created only after target acceptance
+record WorkerState;
+enum WorkerMsg { Start };
+
+fn remote_spawn_accept() -> U64 ! [spawn] ~ [] @nondet;

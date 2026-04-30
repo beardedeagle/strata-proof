@@ -1,0 +1,10 @@
+{
+  "schema_id": "strata.mvp_2.run_result.v1",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.mvp-single-cluster.v1",
+  "partition_visible_failure_success": true,
+  "distributed_supervision_baseline_success": true,
+  "silent_timeout_rejection_success": true,
+  "unsupported_supervision_rejection_success": true,
+  "observability_schema_success": true
+}

@@ -1,0 +1,6 @@
+{
+  "schema_id": "strata.diagnostic_catalog.full-target-2.v1",
+  "hash_subject_format": "scbor-v1",
+  "codes": ["unsupported_feature", "unsupported_claim_surface", "authority_denied", "feature_declaration_mismatch", "runtime_invariant_failed"],
+  "catalog_coverage_verified": true
+}

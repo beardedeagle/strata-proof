@@ -1,0 +1,34 @@
+module full_target_3_supervision_runtime_invariant_failed_full_target_3_duplicate_survival_hidden_str;
+
+record WorkerMsg;
+record RuntimeFailure;
+record Worker;
+record ArtifactIdentity;
+record RuntimeProfileSuccess { node: U64, fingerprint: String, profile: String };
+record MailboxPressure { sends: U64 };
+record SchedulerBudget { steps: U64 };
+record ResourceLimit { requested: U64, limit: U64 };
+record MembershipEpoch { node: U64, fingerprint: String, profile: String };
+record TransportFrame { node: U64, fingerprint: String, profile: String };
+record HeartbeatProfile { outcome_profile_declared: Bool };
+record PartitionProfileRequest { profile_declared: Bool };
+record PartitionReconciliationRequest { child_node: U64, partition_visible: Bool, reconciliation_required: Bool };
+record RemoteTimeoutRequest { node: U64 };
+record ReconciliationPlan { authority_preserved: Bool, partition_visible: Bool };
+record SupervisionOutcome { duplicate_reported: Bool, failure_visible: Bool };
+record CrossClusterRequest { child_node: U64 };
+record EffectDriverRequestEvidence { authority_present: Bool };
+
+proc WorkerProc mailbox bounded(1) {
+    type State = SupervisionOutcome;
+    type Msg = WorkerMsg;
+
+    fn init() -> SupervisionOutcome ! [] ~ [] @det {
+        return SupervisionOutcome { duplicate_reported: true, failure_visible: false };
+    }
+
+    fn step(state: SupervisionOutcome, msg: WorkerMsg) -> ProcResult<SupervisionOutcome> ! [] ~ [panic] @det {
+        return Continue(SupervisionOutcome { duplicate_reported: true, failure_visible: false });
+    }
+}
+

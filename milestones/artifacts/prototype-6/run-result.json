@@ -1,0 +1,8 @@
+{
+  "schema_id": "strata.prototype_6.run_result.v1",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.prototype-0.v2",
+  "pre_revocation_use_accept_success": true,
+  "future_use_denied_success": true,
+  "unsupported_mode_rejection_success": true
+}

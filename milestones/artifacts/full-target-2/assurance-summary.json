@@ -1,0 +1,12 @@
+{
+  "schema_id": "strata.assurance_summary.full-target-2.v1",
+  "milestone": "full-target-2",
+  "assurance_subject": "artifact-policy-semantic-substrate",
+  "run_result_hash_sha384": "910c462e2f99af16d68fd102223526fcf60de46b9449e9e3130e843684b5ee075bbb821cbf43bd136128b80684862daf",
+  "evidence_summary_hash_sha384": "3e843299f7a2d7145319bd2050a5229b404a1930b0374800d241d23256b37aa9c141c66769827efc19660725169a3202",
+  "conformance_matrix_hash_sha384": "11eea9536826154b4b484d9efeb19282922bfd2185838d733483e14efd10cf550738f7c0571cadb2c344bd48bc602622",
+  "semantic_manifest_hash_sha384": "341cad76f543be60a651680beccb5b0c3f2c88d38950c13590922ae1aa4002b2dbe0379f9d439f91a08f77b0755cd713",
+  "authority_manifest_hash_sha384": "ada53bc5c5ec97e3687afe2986f45739a327b2133f6562fa0240c4d19e497fc0d4025dbebd429baf5ffcb0a4cd7b0b22",
+  "protocol_manifest_hash_sha384": "539b19bd2283284eda9125cd38693189d6de3c12a0202c4d110fca15396ad030d377f8196a3deb1cfa552767e346d8ba",
+  "checks_passed": true
+}

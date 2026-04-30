@@ -1,0 +1,7 @@
+{
+  "schema_id": "strata.eval.oracle_result.full-target.v1",
+  "oracle_id": "full-target-closure",
+  "oracle_kind": "deterministic_evidence_bundle",
+  "result": "accepted",
+  "milestone_count": 7
+}

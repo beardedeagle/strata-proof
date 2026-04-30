@@ -1,0 +1,8 @@
+{"event":"upgrade_admission","check":"upgrade_accept_success","passed":true,"profile":"strata.upgrade.v1"}
+{"event":"upgrade_admission","check":"upgrade_without_profile_rejection_success","passed":true,"profile":"strata.upgrade.v1"}
+{"event":"upgrade_admission","check":"upgrade_authority_widening_rejection_success","passed":true,"profile":"strata.upgrade.v1"}
+{"event":"upgrade_admission","check":"upgrade_archive_break_rejection_success","passed":true,"profile":"strata.upgrade.v1"}
+{"event":"upgrade_admission","check":"repository_possession_as_upgrade_authority_rejection_success","passed":true,"profile":"strata.upgrade.v1"}
+{"event":"upgrade_admission","check":"protocol_boundary_without_admission_rejection_success","passed":true,"profile":"strata.upgrade.v1"}
+{"event":"upgrade_admission","check":"upgrade_migration_arm_coverage_rejection_success","passed":true,"profile":"strata.upgrade.v1"}
+{"event":"upgrade_admission","check":"upgrade_replay_rejection_success","passed":true,"profile":"strata.upgrade.v1"}

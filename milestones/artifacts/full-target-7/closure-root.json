@@ -1,0 +1,14 @@
+{
+  "schema_id": "strata.full_target.closure_root.v1",
+  "verification_mode": "outer_closure_root_sha384_v1",
+  "binding_strategy": "outer-final-emitted-trust-root-sha384",
+  "artifacts": [
+    {"artifact":"provenance","path":"milestones/artifacts/full-target-7/provenance.json","emitted_json_hash":"d981d5ae924c02a921efc5a9faf11489a89f3cc58309ac9c61bb5688d8217071142ea046270283423aa865a361c1d7a4","output_record_hash":"6dd5e1c52c6861130be09169334aadc6473f351d0ae18bd65420350cf112160f0542b2a6492faedd3f54cf9da017c948"},
+    {"artifact":"attestation_bundle","path":"milestones/artifacts/full-target-7/attestation.bundle.json","emitted_json_hash":"3a2c42a1b82c6e4cf96c10757b3bb0aa6f93afd946755dc4c05306d685755af7786f345d25e5a04b8bc781d9cfef4691","output_record_hash":"c0e3e7976e3306203de09700b13878fdf616c81e207bbf5163a780babd0586299b895441578cbb1937f05eb4bff900d6"},
+    {"artifact":"publication_bundle","path":"milestones/artifacts/full-target-7/publication.json","emitted_json_hash":"3740afb9f262812d4fc21b47690dd8a61dc1890de75849847e58956da9396ac60c4adb0c7b2478e807bd8b5f3ac956de","output_record_hash":"106438fdc2cbbdc97391995c47ca1a85cf6f65e29c6eb72af44dc66dd759b1081b7f7911205d949890a360b22ba7a457"},
+    {"artifact":"source_runtime_execution_closure","path":"milestones/artifacts/full-target-7/source-runtime-execution-closure.json","emitted_json_hash":"7824876e3e53c7a2c5333b89183d9176d0fd37be8de6196ec0dc916ba366141c2facce21d6db832c14acea2d79edb1a9","output_record_hash":"d8ee3fd7a43a85d7bbeeed787590039ecce895c1d1e46329abed5c783e278fb9a75ac4729b549fcc4bdca4e2bf0149c1"},
+    {"artifact":"recursive_trust_byte_bindings","path":"milestones/artifacts/full-target-7/recursive-trust-byte-bindings.json","emitted_json_hash":"a2ae13a3b8d3c7a71396dd45f6df99291688225df4d058737c2e3034911e08598c58ec19d183d7229b82d724a1369920","output_record_hash":"d50a3bfe8d0ac1e363c1f95f04e1de4a152e9389457a28e401ff51d76db31cf660af43783491e8d212807a5f635974a9"}
+  ],
+  "closure_root_payload_hash": "943f3202c5bbf332c87ac5adef471ca2bcd22a5bb511a1d0a5c6dca85f6d4fc791c2414a5fbcfc7a76ca1ad70e9db859",
+  "closure_root_signed_hash": "dbb9a4f0ad616e7feb5997ba2c62fb8ca96499ef6ee3d0ec79f9509e5b4392275a8020909f6b398de411c2208598b58a"
+}

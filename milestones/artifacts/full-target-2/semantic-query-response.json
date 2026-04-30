@@ -1,0 +1,143 @@
+{
+  "active_policy_input_set_hash": "8ea493ff1bf0c20ffb54bc1b4d277f8e41fbe30895325bf93385e95b71cef00db75edff7020b3db0ca4f8d611bd2b35b",
+  "component_id": "WorkerComponent",
+  "composition_hashes": [
+    "f1d7f4039c76413e1ae2c2792cd267a7f5d1506b921a93819a6077a4e1c468822b31141468e404ffe44d24cc103f5dca"
+  ],
+  "formatted_source_hash_sha384": "1d581122dcfa33161a58ba293923fc4389f469285587d43dc23308e57af6d26deb8daa1b2774eb1a882a7729ef7cf584",
+  "package_id": "strata.full-target-2.artifact-policy-semantic-substrate",
+  "query_kind": "FindAuthorityPath",
+  "query_parameters_hash": "54cfed764a275c21d68c767a49ecc18f03cd405a614eca31b765d8a8d9153da0ce9755fbe6762f97fefa08be67c73b91",
+  "query_request_hash": "97473c310d95b808b0f60b35b1356abbf6e7c8cd79f96aa5290d46a561b4fa9ea3f9e0e8c9ca376060b66e03f5cfc316",
+  "result_count": 4,
+  "result_ordering_version": "strata.semantic.result-order.v1",
+  "results": [
+    {
+      "artifact_hash": "e63a4df3810568034eb7dd4ee21637f87ed825d8921bd3776d86fed8213b8903545dcba06bd97a4beb1e59c7b79da6f2",
+      "descriptor_repr": "Cap<ComponentExport<Worker>>",
+      "detail_hash": "e37f3f9bf77ed155661f1afe8e4f0f2a70232fa84a3d7acd14dc3ea854c85a39c030e4c17b8362bb5159c21ff7a7d9f6",
+      "edge_kind": "component_required_authority",
+      "ifacehash": "56e9993cfbaf4cd03f195026570903a174092a0207b526d5127a64c5a4874fb1d5596a4bc388751825eabb0f766ba3bf",
+      "implhash": "5f7d18d5cc45c8c21c2fe4ce275780776d499c4f5a96abcc7b6bc2b347a080b7d7b6a777b19bbcbd69117493e9352b5f",
+      "kind": "component",
+      "symbol": "WorkerComponent",
+      "undecidable": false
+    },
+    {
+      "artifact_hash": "080cfb3b561c283dd756447213fd0833cb33dd62c443ac9c7dbf4f21d06106dc4caf435f3c6d52765cf75eddba5d474f",
+      "descriptor_repr": "Cap<PortConnect<Worker>>",
+      "detail_hash": "074295585c971dfb393f3a981e79df11df14554b0adf2edb29c0e366e099f19b6e482530a082aee3f8ae2fd58dc0201d",
+      "edge_kind": "port_required_authority",
+      "ifacehash": "7b6e03b7a6259b9e88e0f4c586da435413b0338e1db8f6bbac418a5194833b8183a21ab16eb0c966476f15af5ab1383a",
+      "implhash": "b7bcab08c884602ec9056a4695650d7fa4db4dcfe9399bb58debf3219b541b257efe8d47f33f98b770408b829bbfda18",
+      "kind": "port",
+      "symbol": "WorkerPort",
+      "undecidable": false
+    },
+    {
+      "artifact_hash": "93ec1659c7cc9e492eb79fae2213531c24f2db2cb2d4b1f42fb0239b396bdf03431ae5a7c443844ad65e35bd3d721ba1",
+      "descriptor_repr": "Cap<ProtocolBoundary<Worker>>",
+      "detail_hash": "9d1fa74d0ae07c21c93adef50ce11bfeeb9d0217a4d880d92250afb0fd2221e53026f6c2dc4ff48da2cfb5f7ca351a7c",
+      "edge_kind": "protocol_required_authority",
+      "ifacehash": "87504a13ae2bc5bf7a82c21d5b6dd37d6f0466f43312fcef1289d219c3e030487b96e55557d9a71e2fafb41551b46433",
+      "implhash": "aae9f8ee4b5da595abda579e5ad45cc8d9a30f8e404cdeab7972380828dcdeb220b62c31a4ddc1ca394ad00a888ea1cc",
+      "kind": "protocol",
+      "symbol": "WorkerProtocol",
+      "undecidable": false
+    },
+    {
+      "artifact_hash": "fc3cc87bdcf6b1cab787de46b4f1fa930e65d8e9a6507d29e2752a1b4b78ff709f4eeeacdb4d49d62955f659098e3cc9",
+      "descriptor_repr": "Cap<RemoteSpawn<Worker>>",
+      "detail_hash": "e0001e0ed6ecc27d5baee35fcaefcb1617caa4bb5243b115f9c36353a1012bc6b089ff79f72f4c2d5d90e7c876f395a1",
+      "edge_kind": "remote_required_authority",
+      "ifacehash": "fe4468830b12bad045eb8bbfe74bf08758d52c6ee5d9a2ba787e0aad0b564982f8a2e6571874446630b1486832916191",
+      "implhash": "5cc4299645608247d469d507d72b40af644be47d2daf7d86d32ea76ece991a736efa1b56ae9859a9d199c42855d7bdae",
+      "kind": "remote",
+      "symbol": "worker",
+      "undecidable": false
+    }
+  ],
+  "schema_id": "strata.semantic_query_response.full-target-2.v1",
+  "source_identity_sha384": "8b3d14db792aaf14720013ca9d8eb30a3cf48cd6b7929c288f0da9958e2a6db18e4973ffc0ef35557e437f8a16db8f97",
+  "symbol_catalog": [
+    {
+      "descriptor_repr": "params:Evidence->Evidence effects: may:",
+      "ifacehash": "4310f02d645d506a557f338d10175634c3cebeac3d25fd421690bbb360fcc476f61415938192d6ba4b047e5b4a18a21c",
+      "implhash": "f3215a7052a83f726bd9f2afcb7a61ba947d7b01af5fc0a9c994f5128d514942cd8d97c2bc39e13cc22d42c7817a39a1",
+      "kind": "callable",
+      "symbol": "semantic_edit_plan"
+    },
+    {
+      "descriptor_repr": "params:PolicyTicket,RemotePid<Worker>,Cap<RemoteSpawn<Worker>>->Result<RemotePid<Worker>,Failure> effects:Spawn may:Panic",
+      "ifacehash": "20093d5d0f2ae1d98668208c7e3dbb3a6935543e6589435d4b2d3d2114ee9e761ca675fe7f04630602f96ddacb54b9b3",
+      "implhash": "1388630d994d87183a72bd284618c16abe96189a2bf557df14cf23e8e019147bdf32f8a8667b481b6514b2a589aba50e",
+      "kind": "callable",
+      "symbol": "semantic_query"
+    },
+    {
+      "descriptor_repr": "export:WorkerPort authority:Cap<ComponentExport<Worker>>",
+      "ifacehash": "641865b357c636428b1810ead4d83bbd62c47ee3c98be76b16560f30d79893e92bbb02edac458a8bf27515101caa6c55",
+      "implhash": "6e1c3321889c1aba54f090b40b582856fd4728c396b372097be1d22c0a291c2603bb69919c8c445735351da4194bd3d6",
+      "kind": "component",
+      "symbol": "WorkerComponent"
+    },
+    {
+      "descriptor_repr": "protocol:WorkerProtocol authority:Cap<PortConnect<Worker>>",
+      "ifacehash": "4b9db6cf1ce41a89a6849f28352c821149eb54ddecc0e45ce7e1e92f6176f99986981cd9ed00b6722cc7b9ae099bcfed",
+      "implhash": "58a2a1f43a898be213d7cbfb4b2125ee2bec478601979c8972b4abfde075b975ac7f713996d39e62aac22bfcd9ef5170",
+      "kind": "port",
+      "symbol": "WorkerPort"
+    },
+    {
+      "descriptor_repr": "Cap<ProtocolBoundary<Worker>>",
+      "ifacehash": "7f57fe8d4f92dff1e0338227c03493eaca17b56d6ea6161164c5b4b6f5c2a04fe59dbad44a5276530304de33134d96e5",
+      "implhash": "169f9afe0ef833331a69f7829d6dedaf74a7bcc974c610d59ea2cb6180f35f7c0f54d273104f6325f1f83c28608c1a2d",
+      "kind": "protocol",
+      "symbol": "WorkerProtocol"
+    },
+    {
+      "descriptor_repr": "",
+      "ifacehash": "0015adec0f76347a96132d29e127ac859b443be47bb605b96d2590cecdac8bb2a8541e660f9eda88608cadf985a8409f",
+      "implhash": "2ee914d8d394ee8ea97ce6c8cc0fcad6b7e0fd3f5b7a5b99343fa123ab3f477888c0a726be9495d2915a6e31e8608854",
+      "kind": "record",
+      "symbol": "ArtifactIdentity"
+    },
+    {
+      "descriptor_repr": "",
+      "ifacehash": "4f17a5b055c038f63560adaf5f4e2d6bc8d614f5e02ae908456bc6f38b6e198407b840f1fca913336f5fdc3d7e65edff",
+      "implhash": "251dd17ca17d0a9838c25221efed8265a9b9ce1aae4799dfb9fa6278db81371ec969b018d8c03cc2b6ee0158ffa88539",
+      "kind": "record",
+      "symbol": "Evidence"
+    },
+    {
+      "descriptor_repr": "",
+      "ifacehash": "e581b9fcf23584bd44e7520b508ead85276961c5ca6125f1917ae446536606d600b5d070ca36ad7e6262fe1e2f9da291",
+      "implhash": "71d8dafaf9c6f58162c7db2f74f1730be7a6040f4f6cd0fcbee7f54560f978633820b9db4f76a0178d58830f5d143b31",
+      "kind": "record",
+      "symbol": "Failure"
+    },
+    {
+      "descriptor_repr": "",
+      "ifacehash": "b33920f8323780ed0cd3febb4119a3dbac3f6acf287d6897bdaea4183de6cffd822a7e205a913d54e4928bd45e20117c",
+      "implhash": "3853c05fa738474cfd6f2db5f88306086353dea46d22f756e9fb24bdf7c5368518f27d4e6a483f59bd01889b311b3add",
+      "kind": "record",
+      "symbol": "PolicyTicket"
+    },
+    {
+      "descriptor_repr": "",
+      "ifacehash": "c79fa3f0e0b0275d5730fcad2009e5d43d671b27f888a42238ea48bf271446787fbc707a8365371cbe27f32d02efc745",
+      "implhash": "42507a437f7ffcd545b2f53c6fe00057eb5e6c0b8e3df3900cd4be4f8db4646ca444d125dfe878c0a0fa182440786306",
+      "kind": "record",
+      "symbol": "Worker"
+    },
+    {
+      "descriptor_repr": "remote_type:RemotePid<Worker> authority:Cap<RemoteSpawn<Worker>> artifact:ArtifactIdentity",
+      "ifacehash": "c0a3be8a3507cd894960b83a17f345e10c28fdc8c1d3ef41e3ced93c1b515873b909438f045719bcb6f817cece59c080",
+      "implhash": "7da0f7066167184f1a2490c2b5c84a8d147cb5d5e2d8f9072a0776c292599c6a5d48dde2e4ab66c84305d77237e44251",
+      "kind": "remote",
+      "symbol": "worker"
+    }
+  ],
+  "truncated": false,
+  "typed_ir_hash_sha384": "5335c714f668f383bf6e957c81202367809761d295964d667e923f2791faf5942240c67f8e727e89fc09ce2bec9414c3"
+}

@@ -1,0 +1,6 @@
+{
+  "schema_id": "strata.prototype_5.backend_model.v1",
+  "backend_model": "prototype-local-rust-interpreter-v1",
+  "ct_scope": "local_checked_subset",
+  "network_constant_time": false
+}

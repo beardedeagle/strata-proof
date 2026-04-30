@@ -1,0 +1,8 @@
+{
+  "schema_id": "strata.diagnostic_set.full-target-2.v1",
+  "diagnostics": [
+    {"scenario": "repository_possession_as_execution_authority", "expected_code": "authority_denied", "catalog_bound": true},
+    {"scenario": "protocol_manifest_mismatch", "expected_code": "feature_declaration_mismatch", "catalog_bound": true}
+  ],
+  "diagnostic_set_without_catalog_rejected": true
+}

@@ -1,0 +1,16 @@
+module full_target_2_semantic_runtime_invariant_failed_full_target_2_stale_semantic_edit_plan_str;
+
+security ifc;
+record Worker;
+record ArtifactIdentity;
+record Evidence;
+record Failure;
+record PolicyTicket;
+
+remote worker: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>> artifact ArtifactIdentity;
+protocol WorkerProtocol requires Cap<ProtocolBoundary<Worker>>;
+port WorkerPort protocol WorkerProtocol requires Cap<PortConnect<Worker>>;
+component WorkerComponent exports WorkerPort requires Cap<ComponentExport<Worker>>;
+record StaleSemanticManifest;
+fn stale_semantic_edit_plan(base: StaleSemanticManifest) -> Evidence ! [] ~ [] @det;
+fn stale_semantic_edit_application(base: StaleSemanticManifest) -> Evidence ! [] ~ [] @det;

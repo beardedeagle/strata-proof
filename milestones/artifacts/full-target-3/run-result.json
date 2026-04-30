@@ -1,0 +1,24 @@
+{
+  "schema_id": "strata.full_target_3.run_result.v1",
+  "milestone": "full-target-3",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.full-target.v1",
+  "checks": {
+    "runtime_profile_breadth_success": true,
+    "source_to_runtime_execution_success": true,
+    "source_to_runtime_failure_observed": true,
+    "partition_visible_reconciliation_success": true,
+    "mailbox_overflow_rejection_success": true,
+    "scheduler_non_progress_observability_success": true,
+    "resource_exhaustion_rejection_success": true,
+    "effect_driver_denial_visible_success": true,
+    "silent_timeout_rejection_success": true,
+    "unsupported_partition_semantics_rejection_success": true,
+    "heartbeat_suppression_rejection_success": true,
+    "transport_mismatch_rejection_success": true,
+    "membership_validity_window_rejection_success": true,
+    "reconciliation_authority_widening_rejection_success": true,
+    "duplicate_survival_observability_success": true,
+    "cross_cluster_without_federation_rejection_success": true
+  }
+}

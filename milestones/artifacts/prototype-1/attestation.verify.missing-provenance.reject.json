@@ -1,0 +1,5 @@
+{
+  "verification_profile": "prototype.integrity.sha384.v1",
+  "status": "rejected",
+  "error_kind": "missing_provenance"
+}

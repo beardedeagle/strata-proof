@@ -1,0 +1,7 @@
+module full_target_2_authority_authority_denied_full_target_2_repository_possession_as_execution_authority_str;
+
+record Worker;
+record ArtifactIdentity;
+record Failure;
+remote worker: RemotePid<Worker> artifact ArtifactIdentity;
+fn possess(worker: RemotePid<Worker>) -> Result<RemotePid<Worker>, Failure> ! [spawn] ~ [panic] @nondet;

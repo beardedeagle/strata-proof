@@ -1,0 +1,5 @@
+module full_target_1_remote_spawn_missing_artifact_identity;
+
+record Worker;
+
+remote worker_ref: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>>;

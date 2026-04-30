@@ -1,0 +1,55 @@
+{
+  "schema_id": "strata.scope_lock.full-target-0.v1",
+  "milestone": "full-target-0",
+  "locked_at_phase": "post-mvp-pre-full-target-1",
+  "implementation_order": [
+    "full-target-0",
+    "full-target-1",
+    "full-target-2",
+    "full-target-3",
+    "full-target-4",
+    "full-target-5",
+    "full-target-6",
+    "full-target-7"
+  ],
+  "locked_decisions": {
+    "current_public_claim": "mvp",
+    "current_claim_scope": "single_cluster_admitted_subset",
+    "public_claim_after_full_target_0": "mvp",
+    "full_target_claim_first_available_at": "full-target-7",
+    "full_target_0_is_scoping_only": true,
+    "scoping_records_do_not_satisfy_later_implementation_milestones": true,
+    "roadmap_edits_must_not_weaken_final_spec_obligations": true,
+    "source_to_runtime_execution_gate_required_for_full_target_closure": true,
+    "implementation_broadening_allowed": false,
+    "source_file_extension": ".str",
+    "source_content_type": "text/x-strata",
+    "required_review_specs": [
+      "docs/spec/strata_v0.16.0_spec.md",
+      "docs/spec/mantle_v0.12.0_spec.md",
+      "docs/spec/strata_evaluation_harness_v0.3.0_spec.md"
+    ]
+  },
+  "allowed_outputs": [
+    "milestones/conformance-matrix/full-target-0.md",
+    "milestones/artifacts/full-target-0/gap-map.json",
+    "milestones/artifacts/full-target-0/claim-ledger.json",
+    "milestones/artifacts/full-target-0/scope-lock.json",
+    "milestones/artifacts/full-target-0/feature-declaration.json",
+    "milestones/artifacts/full-target-0/run-result.json",
+    "milestones/artifacts/full-target-0/observability.jsonl",
+    "milestones/reports/full-target-0/evidence-summary.md",
+    "milestones/reports/full-target-0/reproducibility-report.md",
+    "crates/strata-harness/src/lib.rs"
+  ],
+  "out_of_scope": [
+    "new Strata source syntax",
+    "parser broadening",
+    "checker broadening",
+    "runtime broadening",
+    "repository fetch implementation",
+    "upgrade implementation",
+    "federation implementation",
+    "full-target publication"
+  ]
+}

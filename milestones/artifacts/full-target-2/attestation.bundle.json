@@ -1,0 +1,24 @@
+{
+  "schema_id": "strata.attestation_bundle.full-target.v1",
+  "kind": "attestation_bundle",
+  "hash_subject_format": "scbor-v1",
+  "verification_mode": "reference_bundle",
+  "provenance_payload_hash": "9b62093b9f4df46fd20a1cf3aa9b80c04f27adf0ed6315d2de9fdf218c4c0338b5575f2bf61632584bffc26aad5f28f8",
+  "provenance_signed_hash": "36095a9add8a71cf2eb2c1411108cebee966765898976bb34b6f30f2ffb3e8d4ff9801d4c831fb558d00bb18f9064fd1",
+  "semantic_manifest_hash": "341cad76f543be60a651680beccb5b0c3f2c88d38950c13590922ae1aa4002b2dbe0379f9d439f91a08f77b0755cd713",
+  "authority_manifest_hash": "ada53bc5c5ec97e3687afe2986f45739a327b2133f6562fa0240c4d19e497fc0d4025dbebd429baf5ffcb0a4cd7b0b22",
+  "protocol_manifest_hash": "539b19bd2283284eda9125cd38693189d6de3c12a0202c4d110fca15396ad030d377f8196a3deb1cfa552767e346d8ba",
+  "unsafe_audit_hash": "99d724078590b8693df24213d58acdb3c9e03d8461945765ce8659953c52de102b1df77fcb55ccab7524aabd3b30623d",
+  "assurance_summary_hash": "96a55f67e6e0b1c1bb201803250a0694107e9cfb4c93ce575b07c2840bd1b23cfd9fb98edcaf42b1cc03378a7f712c19",
+  "assurance_realization_hash": "cb369dc4e6a5154c4d179b47c93d1dc6406f6e3d5a129f18e8fa8a3913ad0d0f60dd2ccdb98f03327eef55b937920144",
+  "required_companion_artifacts": ["assurance_realization", "assurance_summary", "authority_manifest", "build_policy", "component_composition", "diagnostic_catalog", "equiv_witness", "feature_declaration", "protocol_manifest", "provenance", "schema_catalog", "semantic_diff", "semantic_edit_application", "semantic_edit_plan", "semantic_manifest", "semantic_query_request", "semantic_query_response", "tooling_events", "trust_policy"],
+  "companion_artifact_hashes": [
+
+  ],
+  "signatures": [
+    {"profile_id": "full-target.reference-bundle.sha384.v1", "key_id": "full-target-attestation-key", "signed_object_hash": "febe86638006c46e884bd82ef069ba0c8f37bd5db099e6f92b34947a8cafd18b6796700a83534ddb64a45349c0cdc1d0"}
+  ],
+  "attestation_payload_hash": "febe86638006c46e884bd82ef069ba0c8f37bd5db099e6f92b34947a8cafd18b6796700a83534ddb64a45349c0cdc1d0",
+  "attestation_signed_hash": "1daafa54f24fa936351b3de7eab06f04964ae02d2fe0f60bfaa7a927750c884167785d0bf1f70e1052359c83dafef92b",
+  "canonical_hash_sha384": "1daafa54f24fa936351b3de7eab06f04964ae02d2fe0f60bfaa7a927750c884167785d0bf1f70e1052359c83dafef92b"
+}

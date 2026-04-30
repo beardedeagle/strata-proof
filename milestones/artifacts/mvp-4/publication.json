@@ -1,0 +1,10 @@
+{
+  "schema_id": "strata.mvp_4.publication.v1",
+  "claim_label": "mvp",
+  "implementation_label": "MVP single-cluster implementation",
+  "claim_scope": "single_cluster_admitted_subset",
+  "prototype_band_complete": true,
+  "mvp_band_complete": true,
+  "excluded_surfaces": ["upgrade", "federation", "broad_performance_claims"],
+  "feature_declaration_hash": "80c4266cc8fca212f04780d7e81763dd260d69afbbfad687fe75888d932b9698ea1e3aad0eadf1f8e78c02d378bddc62"
+}

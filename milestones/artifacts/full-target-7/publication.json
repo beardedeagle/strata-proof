@@ -1,0 +1,42 @@
+{
+  "schema_id": "strata.publication_bundle.full-target.v1",
+  "publication_mode": "redacted",
+  "claim_label": "full target",
+  "feature_declaration_hash": "4be62e43c8104ab8b5e2c847cb2b10cde8670255caca14fda4660bb6cebf1b7ac2f4a3df89565a0b2efa9862ce78ec8e",
+  "provenance_payload_hash": "7fa6955b02eaa970c0c76e68d223bc8beae405d0d8d5df06ad1abd83467233a68ed004d145307dcfa36b78da9b21d644",
+  "provenance_signed_hash": "00013e1a1e4c8c6c4e5fcfa324e375c1e65241de7485afaab86e5be60c5fde3ce8b9ef94206ccede8bf362092ea28a77",
+  "attestation_payload_hash": "d4549f22fdda5a9346a8264747270b66fbc1d3f0fc6c0df8a227e636dd3195f4990feaef0667ea71c69a5994dbf811b5",
+  "attestation_signed_hash": "8f7c6fc9ca4f6e36d2f4b0f42dc7a86870be96473019b746de333b7bff54bd819c21b5095a798085c3b2877246bb65dd",
+  "source_runtime_execution_hash": "794459644532688b9f63c2d3c67fea69525cb326f9a539a273a4317078ea4ab9eea73c9a3375ca6e02a8b81330d0e80f",
+  "source_runtime_execution_closure_hash": "7824876e3e53c7a2c5333b89183d9176d0fd37be8de6196ec0dc916ba366141c2facce21d6db832c14acea2d79edb1a9",
+  "recursive_trust_byte_bindings_artifact": "recursive_trust_byte_bindings",
+  "closure_root_artifact": "closure_root",
+  "metric_payload_hash": "7db220f36236d0cdc5e193021eff54a4d56b3526bcbfa9629df74715e387c96282c6d9c871c0165667aaa56dd6bac5dc",
+  "oracle_results_hash": "936302b77dcfce3c030ea792d449ccdd19e874bb952cb3df839e0e8328ccb46d746cbadc15c726afe19b3ee91d7d2446",
+  "published_artifacts": ["aggregate_report", "attestation_bundle", "authority_manifest", "build_policy", "closure_root", "component_composition", "evidence_index", "feature_declaration", "federation_policy", "metric_payload", "non_claims", "oracle_results", "provenance", "publication_bundle", "recursive_trust_byte_bindings", "redaction_policy", "run_results", "runtime_feature_declaration", "schema_transition", "semantic_manifest", "source_runtime_execution", "source_runtime_execution_closure", "trust_policy"],
+  "published_build_env_hash": "33a1d4cab89c740410efe46290c79590ed130c7d6f73ed572b2d4bb825d2f269e61e6b7b04c669ecb3c7d3d7e55d3a08",
+  "published_build_recipe_hash": "0552b40551519fbe28ef2260357db2fbf5e2a95e5cb2b7b059458b09541837c53ae70e5b833f5176c314c6d82bceabbb",
+  "redacted_env_names": ["STRATA_SIGNING_KEY", "STRATA_REPOSITORY_TOKEN"],
+  "redaction_classes": ["build_environment", "operator_identity", "local_path", "raw_runtime_payload"],
+  "publication_build_policy_payload_hashes": ["6ddd243deb8717b8a5fa5228c392be27589ffa8f56c2636f73d9c26841440bcf6ab964eae5ea841d20aa0dd2679434ad"],
+  "publication_build_policy_signed_hashes": ["35b53c16fe2f57c990c046acb6d68b7857eae98c1229bce92ceedf8370b9213d6b6ccd63be00c95e50d3775aa5277d2c"],
+  "evidence_index": {
+  "schema_id": "strata.evidence_index.full-target-7.v1",
+  "entries": [
+    {"milestone":"full-target-0","run_result_hash":"230d32a9ef1b3c899a4f8c61a3c20ab5c34ca68bc966615758b1d8f14680f1c521080433c4de64fd69a47a01c94c04a3","status":"passed"},
+    {"milestone":"full-target-1","run_result_hash":"8fa0f9f92813662175bcb780938711182fa56976eca5cbe17a75a5b38a0879a8357cfd0dca6278f56c96d85d4fc2f523","status":"passed"},
+    {"milestone":"full-target-2","run_result_hash":"910c462e2f99af16d68fd102223526fcf60de46b9449e9e3130e843684b5ee075bbb821cbf43bd136128b80684862daf","status":"passed"},
+    {"milestone":"full-target-3","run_result_hash":"8184e4a21d12788b48119d0f897f709e4beed9203dd8e89feb9a279af5341ff11fa1bc14cc1dc188d617ab4aeb0dc01f","status":"passed"},
+    {"milestone":"full-target-4","run_result_hash":"b34da3646f7cbe639b3cdf9e943528bb2a8b6882564a478d566c319b0c2963df67a08748cdd45d804c8dc0493202137d","status":"passed"},
+    {"milestone":"full-target-5","run_result_hash":"25a1c36d9965594363ad2d7619cd01ed424b96411069cc6edd236f6eab1510190bcdb8544b71a05f8046e9d450981393","status":"passed"},
+    {"milestone":"full-target-6","run_result_hash":"a68dc8d01913fd05a4f58b8a16f7a32e8d3ed9bd37ab43dd291d1cbf645bb668fbb2668a6b417e09f9f6072b436836cd","status":"passed"}
+  ]
+},
+  "evidence_index_hash": "1d419f63fddf4410ff324f1fe42eb8668046882661a5ad862c7125e9f3698948f3f41a5591fd4fbb226d9746044d43da",
+  "non_claims": {
+  "schema_id": "strata.full_target.non_claims.v1",
+  "known_non_claims": ["production_sla", "network_constant_time", "arbitrary_live_stack_mutation", "unbounded_federation_transparency"]
+},
+  "non_claims_hash": "0f70f8bb6a3fabd6926b9d3e5f75a9a569f12d86abfc52f215766c400da3a7838277339c7c16ab071ee818a05b870cdc",
+  "status": "passed"
+}

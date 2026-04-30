@@ -1,0 +1,8 @@
+module mvp_2_supervision_unsupported_feature_cluster_out_of_subset;
+
+// mvp-2: supervision.unsupported_feature.cluster.out-of-subset-distributed-supervision
+// scenario: distributed_supervise_with_federated_reconcile(node_2_worker)
+// expected failure: out-of-subset-distributed-supervision
+record DistributedSupervisorScenario;
+
+fn reject_out_of_subset_distributed_supervision() -> U64 ! [] ~ [] @nondet;

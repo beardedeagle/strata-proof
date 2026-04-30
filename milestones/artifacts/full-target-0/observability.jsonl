@@ -1,0 +1,8 @@
+{"event":"full_target_scope_check","milestone":"full-target-0","check":"scoping_artifacts_present_success","result":"accepted"}
+{"event":"full_target_scope_check","milestone":"full-target-0","check":"mvp_baseline_evidenced_success","result":"accepted"}
+{"event":"full_target_scope_check","milestone":"full-target-0","check":"required_specs_mapped_success","result":"accepted"}
+{"event":"full_target_scope_check","milestone":"full-target-0","check":"deferred_surface_owner_coverage_success","result":"accepted"}
+{"event":"full_target_scope_check","milestone":"full-target-0","check":"claim_ledger_publication_guard_success","result":"accepted"}
+{"event":"full_target_scope_check","milestone":"full-target-0","check":"scope_lock_blocks_broadening_success","result":"accepted"}
+{"event":"full_target_scope_check","milestone":"full-target-0","check":"reports_preserve_boundary_success","result":"accepted"}
+{"event":"full_target_scope_check","milestone":"full-target-0","check":"full_target_publication_guardrail_success","result":"accepted"}

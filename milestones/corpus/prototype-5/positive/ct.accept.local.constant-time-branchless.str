@@ -1,0 +1,6 @@
+module ct_branchless;
+
+security ifc;
+
+// backend: prototype-local-rust-interpreter-v1
+fn ct_branchless(secret: Labeled<U64, secret, validated>) -> Labeled<U64, secret, validated> ! [mut] ~ [] @det @constant_time(checked) ifc pc <= (internal, validated) { return secret; }

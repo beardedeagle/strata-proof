@@ -1,0 +1,38 @@
+{
+  "name": "strata-language",
+  "displayName": "Strata Language",
+  "description": "Syntax and file association support for Strata source files.",
+  "version": "0.1.0",
+  "publisher": "strata-project",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "strata",
+        "aliases": [
+          "Strata",
+          "strata"
+        ],
+        "extensions": [
+          ".str"
+        ],
+        "mimetypes": [
+          "text/x-strata"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "strata",
+        "scopeName": "source.str",
+        "path": "./syntaxes/strata.tmLanguage.json"
+      }
+    ]
+  }
+}

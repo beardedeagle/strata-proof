@@ -1,0 +1,10 @@
+{
+  "schema_id": "strata.authority_manifest.full-target-2.v1",
+  "source_identity_sha384": "8b3d14db792aaf14720013ca9d8eb30a3cf48cd6b7929c288f0da9958e2a6db18e4973ffc0ef35557e437f8a16db8f97",
+  "remote_authority_edges": 1,
+  "protocol_authority_edges": 1,
+  "port_authority_edges": 1,
+  "component_authority_edges": 1,
+  "authority_manifest_match": true,
+  "authority_manifest_mismatch_rejected": true
+}

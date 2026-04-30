@@ -1,0 +1,13 @@
+{
+  "application_verified": true,
+  "base_source_hash_sha384": "873c4a426514cb3df7b723902d8356172eaba34169c6b2f27efa72c60af57e6753fd737251a6a64dbd1a5c1f097e9cc3",
+  "expected_delta_hash": "6dcf9f45a008ca00b48f2ba4f22b87f51432220fdc97cab0612d55bea454ebcd7168df9480a58c3d57249bcaa4e7113f",
+  "observed_delta_hash": "6dcf9f45a008ca00b48f2ba4f22b87f51432220fdc97cab0612d55bea454ebcd7168df9480a58c3d57249bcaa4e7113f",
+  "plan_base_hash": "4deac44c1047f3e7564ff694514804669e8b9450135db341a0732972d020fde01d63c1bdea6b7d32b8d1029f88946206",
+  "plan_hash": "b3a5d62a462a4ffc6799382ed05b714c940402374ef855abf81601b3da5737f177f23d79a002243f720f7c8505bc3529",
+  "rebuilt_semantic_manifest_hash": "8b3d14db792aaf14720013ca9d8eb30a3cf48cd6b7929c288f0da9958e2a6db18e4973ffc0ef35557e437f8a16db8f97",
+  "rebuilt_source_hash_sha384": "8f9c9769fb38432f628a70ba2c1fbc8da94aa38bbf20e11ce556549936fb291b778d5d1e45b60dcc0352ce762db28f2e",
+  "result": "applied",
+  "schema_id": "strata.semantic_edit_application.full-target-2.v1",
+  "source_rebuilt": true
+}

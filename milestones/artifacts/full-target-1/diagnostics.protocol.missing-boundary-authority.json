@@ -1,0 +1,8 @@
+{
+  "schema_id": "strata.full-target-1.diagnostic.v1",
+  "artifact": "diagnostics.protocol.missing-boundary-authority.json",
+  "status": "rejected",
+  "expected_code": "authority_denied",
+  "actual_code": "authority_denied",
+  "message_hash_sha384": "9e27b1cbb3bffe0ae688af56d5ab73e59b7af464d00dfc02353f9cb3ca8f64f9a42750db2f2b56acee5c3b7ce0bf6bc5"
+}

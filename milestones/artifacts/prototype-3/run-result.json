@@ -1,0 +1,11 @@
+{
+  "schema_id": "strata.prototype_3.run_result.v1",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.prototype-0.v2",
+  "authority_denial_success": true,
+  "malformed_archive_rejection_success": true,
+  "typehash_mismatch_rejection_success": true,
+  "archive_accept_success": true,
+  "unsupported_feature_rejection_success": true,
+  "failure_kind_taxonomy_present": true
+}

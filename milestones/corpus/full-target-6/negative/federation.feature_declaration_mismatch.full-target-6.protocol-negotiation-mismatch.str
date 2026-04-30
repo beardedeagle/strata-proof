@@ -1,0 +1,41 @@
+module full_target_6_federation_feature_declaration_mismatch_full_target_6_protocol_negotiation_mismatch_str;
+
+security ifc;
+record ClusterOne;
+record ClusterTwo;
+record Worker;
+record WorkerMsg;
+record RemoteWorkerMsg;
+record RemoteWorkerState { admitted: Bool };
+record ArtifactIdentity;
+record FederationFailure;
+record FederatedSpawnRequest { remote_node: U64, remote_fingerprint: String, membership_epoch: U64, artifact_hash: String, artifact_signed: Bool, artifact_stale: Bool, artifact_policy_admitted: Bool };
+
+proc WorkerProc mailbox bounded(1) {
+    type State = FederatedSpawnRequest;
+    type Msg = WorkerMsg;
+
+    fn init() -> FederatedSpawnRequest ! [] ~ [] @det {
+        return FederatedSpawnRequest { remote_node: 2, remote_fingerprint: "node-2-key", membership_epoch: 7, artifact_hash: "full-target-6.ArtifactIdentity", artifact_signed: true, artifact_stale: false, artifact_policy_admitted: true };
+    }
+
+    fn step(state: FederatedSpawnRequest, msg: WorkerMsg) -> ProcResult<FederatedSpawnRequest> ! [spawn] ~ [panic] @det {
+        return Continue(FederatedSpawnRequest { remote_node: 2, remote_fingerprint: "node-2-key", membership_epoch: 7, artifact_hash: "full-target-6.ArtifactIdentity", artifact_signed: true, artifact_stale: false, artifact_policy_admitted: true });
+    }
+}
+
+proc RemoteWorkerProc mailbox bounded(1) {
+    type State = RemoteWorkerState;
+    type Msg = RemoteWorkerMsg;
+
+    fn init() -> RemoteWorkerState ! [] ~ [] @det {
+        return RemoteWorkerState { admitted: true };
+    }
+
+    fn step(state: RemoteWorkerState, msg: RemoteWorkerMsg) -> ProcResult<RemoteWorkerState> ! [] ~ [panic] @det {
+        return Continue(RemoteWorkerState { admitted: true });
+    }
+}
+
+remote worker: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>> artifact ArtifactIdentity;
+federation ClusterOne -> ClusterTwo profile strata.dist.federation.v1 requires Cap<CrossCluster<ClusterOne, ClusterTwo>> policy admitted authority attenuated ifc permitted revocation visible transport authenticated;

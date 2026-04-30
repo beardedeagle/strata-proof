@@ -1,0 +1,5 @@
+{
+  "schema_id": "mantle.observability_schema.full-target-3.v1",
+  "required_events": ["process_lifecycle", "mailbox_pressure", "partition_observed", "reconciliation_required", "transport_denied"],
+  "all_checks_observable": true
+}

@@ -1,0 +1,10 @@
+module mvp_0_transport_accept_cluster_mtls_basic;
+
+// mvp-0: transport.accept.cluster.mtls-basic
+// profile: mantle.transport.strict.mtls-local.v1
+// cluster: single-cluster
+// scenario: remote_transport node_1 -> node_2
+// expected: authenticated peer accepted
+record TransportScenario;
+
+fn transport_auth_accept() -> U64 ! [] ~ [] @det;

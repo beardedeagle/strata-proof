@@ -1,0 +1,34 @@
+module full_target_3_membership_authority_denied_full_target_3_validity_window_violation_str;
+
+record WorkerMsg;
+record RuntimeFailure;
+record Worker;
+record ArtifactIdentity;
+record RuntimeProfileSuccess { node: U64, fingerprint: String, profile: String };
+record MailboxPressure { sends: U64 };
+record SchedulerBudget { steps: U64 };
+record ResourceLimit { requested: U64, limit: U64 };
+record MembershipEpoch { node: U64, fingerprint: String, profile: String };
+record TransportFrame { node: U64, fingerprint: String, profile: String };
+record HeartbeatProfile { outcome_profile_declared: Bool };
+record PartitionProfileRequest { profile_declared: Bool };
+record PartitionReconciliationRequest { child_node: U64, partition_visible: Bool, reconciliation_required: Bool };
+record RemoteTimeoutRequest { node: U64 };
+record ReconciliationPlan { authority_preserved: Bool, partition_visible: Bool };
+record SupervisionOutcome { duplicate_reported: Bool, failure_visible: Bool };
+record CrossClusterRequest { child_node: U64 };
+record EffectDriverRequestEvidence { authority_present: Bool };
+
+proc WorkerProc mailbox bounded(1) {
+    type State = MembershipEpoch;
+    type Msg = WorkerMsg;
+
+    fn init() -> MembershipEpoch ! [] ~ [] @det {
+        return MembershipEpoch { node: 99, fingerprint: "node-99-key", profile: "StrictMtlsV1" };
+    }
+
+    fn step(state: MembershipEpoch, msg: WorkerMsg) -> ProcResult<MembershipEpoch> ! [] ~ [panic] @det {
+        return Continue(MembershipEpoch { node: 99, fingerprint: "node-99-key", profile: "StrictMtlsV1" });
+    }
+}
+

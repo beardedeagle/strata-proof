@@ -1,0 +1,17 @@
+{
+  "schema_id": "strata.federation_policy.full-target-6.v1",
+  "profile": "strata.dist.federation.v1",
+  "declared_from_cluster": "ClusterOne",
+  "declared_to_cluster": "ClusterTwo",
+  "declared_runtime_from_cluster": 1,
+  "declared_runtime_to_cluster": 2,
+  "cross_cluster_authority": "CrossCluster<ClusterOne, ClusterTwo>",
+  "cross_cluster_authority_matches_route": true,
+  "requires_cross_cluster_capability": true,
+  "policy_admission_checked": true,
+  "authority_attenuation_checked": true,
+  "ifc_checked": true,
+  "revocation_visibility_checked": true,
+  "protocol_negotiation_checked": true,
+  "membership_window_checked": true
+}

@@ -1,0 +1,9 @@
+module full_target_4_ct_unsupported_claim_surface_full_target_4_network_constant_time_claim_str;
+
+security ifc;
+record Worker;
+record RemoteFailure;
+
+remote worker: RemotePid<Worker> requires Cap<RemoteSend<Worker>> artifact ArtifactIdentity;
+record ArtifactIdentity;
+fn send_secret(worker: RemotePid<Worker>, cap: Cap<RemoteSend<Worker>>) -> Result<Unit, RemoteFailure> ! [send] ~ [panic] @nondet @constant_time(checked);

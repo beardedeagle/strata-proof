@@ -1,0 +1,8 @@
+{"event":"full_target_check","milestone":"full-target-6","check":"federation_accept_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-6","check":"cross_cluster_without_profile_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-6","check":"federation_without_policy_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-6","check":"cross_cluster_delegation_widening_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-6","check":"federation_ifc_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-6","check":"federation_revocation_visibility_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-6","check":"federation_membership_window_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-6","check":"federation_protocol_negotiation_rejection_success","result":"accepted"}

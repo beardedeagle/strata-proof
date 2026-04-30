@@ -1,0 +1,16 @@
+{"event":"full_target_check","milestone":"full-target-3","check":"runtime_profile_breadth_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"source_to_runtime_execution_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"source_to_runtime_failure_observed","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"partition_visible_reconciliation_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"mailbox_overflow_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"scheduler_non_progress_observability_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"resource_exhaustion_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"effect_driver_denial_visible_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"silent_timeout_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"unsupported_partition_semantics_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"heartbeat_suppression_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"transport_mismatch_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"membership_validity_window_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"reconciliation_authority_widening_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"duplicate_survival_observability_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-3","check":"cross_cluster_without_federation_rejection_success","result":"accepted"}

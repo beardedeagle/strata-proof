@@ -1,0 +1,7 @@
+{
+  "schema_id": "strata.ifc_policy_summary.full-target-4.v1",
+  "profile": "full-target.broader-ifc-v1",
+  "boundary_accept_verified": true,
+  "illegal_transfer_rejected": true,
+  "policy_without_declaration_rejected": true
+}

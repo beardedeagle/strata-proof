@@ -1,0 +1,13 @@
+{
+  "schema_id": "strata.repository_admission.full-target-2.v1",
+  "artifact_kind": "repository_admission",
+  "source_identity_sha384": "4deac44c1047f3e7564ff694514804669e8b9450135db341a0732972d020fde01d63c1bdea6b7d32b8d1029f88946206",
+  "archive_type_descriptor": "FullTarget2.WorkerArtifact",
+  "archive_verified": true,
+  "repository_admitted": true,
+  "unsigned_rejected": true,
+  "stale_rejected": true,
+  "policy_denied_rejected": true,
+  "typehash_mismatch_rejected": true,
+  "run_result_hash_sha384": "910c462e2f99af16d68fd102223526fcf60de46b9449e9e3130e843684b5ee075bbb821cbf43bd136128b80684862daf"
+}

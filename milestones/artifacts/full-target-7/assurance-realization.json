@@ -1,0 +1,16 @@
+{
+  "schema_id": "strata.assurance_realization.full-target-7.v1",
+  "milestone": "full-target-7",
+  "realized_claims": ["source_runtime_execution", "metrics", "oracles", "redaction", "publication_non_claims"],
+  "source_runtime_execution_hash_sha384": "794459644532688b9f63c2d3c67fea69525cb326f9a539a273a4317078ea4ab9eea73c9a3375ca6e02a8b81330d0e80f",
+  "metric_payload_hash_sha384": "7db220f36236d0cdc5e193021eff54a4d56b3526bcbfa9629df74715e387c96282c6d9c871c0165667aaa56dd6bac5dc",
+  "oracle_results_hash_sha384": "936302b77dcfce3c030ea792d449ccdd19e874bb952cb3df839e0e8328ccb46d746cbadc15c726afe19b3ee91d7d2446",
+  "redaction_policy_hash_sha384": "45ba5affc25c5f250b16de55d5cfcc91d1ce38978e1d01b4ba72ceb0b05b90983b5bfd21d57ca375ef07f60e7e34f745",
+  "non_claims_hash_sha384": "0f70f8bb6a3fabd6926b9d3e5f75a9a569f12d86abfc52f215766c400da3a7838277339c7c16ab071ee818a05b870cdc",
+  "conformance_closure_report_hash_sha384": "fb62933ec36e0573a3675e6f7b2b51c469283787915ea2ae8c81b0204d4ef47b8c03c4d55483d3155bfb1e8010f5a5f6",
+  "evidence_index_report_hash_sha384": "365282e5d88f9a23b8d49f886927a8c9250103de26bfb8eaa4e4f8dbef332f97ef24ebd81ad3efa6d67997204a8e82ca",
+  "redaction_notes_report_hash_sha384": "5ca0b327b112f4716e3bf608b425901a8859697cf616ec7ce034cf04f60606ec4e31a703dca8471a958b0d0ccb79de5f",
+  "source_runtime_gate_passed": true,
+  "metric_oracle_gate_passed": true,
+  "redaction_gate_passed": true
+}

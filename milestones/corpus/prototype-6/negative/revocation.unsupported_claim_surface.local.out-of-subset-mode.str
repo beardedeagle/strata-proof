@@ -1,0 +1,3 @@
+module revocation_mode_out_of_subset;
+
+// revocation-mode: cluster-propagating-v1

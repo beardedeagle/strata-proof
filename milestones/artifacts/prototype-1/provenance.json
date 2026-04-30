@@ -1,0 +1,16 @@
+{
+  "schema_id": "strata.provenance.prototype-1.v1",
+  "kind": "provenance",
+  "hash_subject_format": "scbor-v1",
+  "subject_name": "prototype-1/feature-declaration",
+  "workspace_root": ".",
+  "generator": "prototype-1.trust-substrate",
+  "source_inputs": [
+    "Cargo.toml",
+    "crates/strata-artifacts/src/lib.rs",
+    "docs/implementation/prototype-0.md",
+    "milestones/artifacts/prototype-0/feature-declaration.json"
+  ],
+  "feature_declaration_hash": "98b35f46b14a9c15792dc62fb56640276a84bf43b2003dacd124f0b7127f83d584ca62f93d0859d0a6f065895e746983",
+  "canonical_hash_sha384": "6aa657d8932f8c7f6d024681fe66e174fda205f0f823243d45e6e98a31b0bda46d76d8e2434e8eef56e0c982caa9b2ac"
+}
