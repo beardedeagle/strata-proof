@@ -1,0 +1,20 @@
+{
+  "after_source_identity_sha384": "8b3d14db792aaf14720013ca9d8eb30a3cf48cd6b7929c288f0da9958e2a6db18e4973ffc0ef35557e437f8a16db8f97",
+  "after_typed_ir_hash_sha384": "5335c714f668f383bf6e957c81202367809761d295964d667e923f2791faf5942240c67f8e727e89fc09ce2bec9414c3",
+  "authority_path_delta": [],
+  "before_source_identity_sha384": "4deac44c1047f3e7564ff694514804669e8b9450135db341a0732972d020fde01d63c1bdea6b7d32b8d1029f88946206",
+  "before_typed_ir_hash_sha384": "5d541c957330f0a6b4bc87eaf3d3f6acce061944c0d158b058a4d5f6198133fd5f3963f52617c8222529c6010708c24e",
+  "deterministic": true,
+  "expected_delta_hash": "6dcf9f45a008ca00b48f2ba4f22b87f51432220fdc97cab0612d55bea454ebcd7168df9480a58c3d57249bcaa4e7113f",
+  "observed_delta_hash": "6dcf9f45a008ca00b48f2ba4f22b87f51432220fdc97cab0612d55bea454ebcd7168df9480a58c3d57249bcaa4e7113f",
+  "observed_diff_source": "semantic_edit_plan_rebuild",
+  "observed_rebuilt_semantic_manifest_hash": "8b3d14db792aaf14720013ca9d8eb30a3cf48cd6b7929c288f0da9958e2a6db18e4973ffc0ef35557e437f8a16db8f97",
+  "observed_rebuilt_source_hash_sha384": "8f9c9769fb38432f628a70ba2c1fbc8da94aa38bbf20e11ce556549936fb291b778d5d1e45b60dcc0352ce762db28f2e",
+  "rebuild_performed": true,
+  "schema_id": "strata.semantic_diff.full-target-2.v1",
+  "stale_manifest_rejected": true,
+  "symbol_delta": [
+    "callable:semantic_edit_plan",
+    "callable:semantic_query"
+  ]
+}

@@ -1,0 +1,10 @@
+module mvp_3_ct_unsupported_claim_surface_cluster_backend_outside_declaration;
+
+security ifc;
+
+// mvp-3: ct.unsupported_claim_surface.cluster.backend-outside-declaration
+// scenario: remote_ct_boundary(node_2, undeclared_backend_payload)
+// expected failure: backend-outside-declaration
+record CtBoundaryScenario;
+
+fn reject_backend_outside_declaration(payload: U64) -> U64 ! [] ~ [] @det @constant_time(checked);

@@ -1,0 +1,9 @@
+{"event":"full_target_check","milestone":"full-target-1","check":"positive_remote_source_accept_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-1","check":"positive_boundary_accept_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-1","check":"remote_send_authority_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-1","check":"missing_artifact_identity_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-1","check":"forged_local_identity_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-1","check":"failure_path_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-1","check":"protocol_authority_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-1","check":"component_composition_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-1","check":"pseudo_statement_rejection_success","result":"accepted"}

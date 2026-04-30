@@ -1,0 +1,22 @@
+module full_target_3_runtime_runtime_invariant_failed_full_target_3_source_runtime_type_failure_str;
+
+record WorkerState;
+record WorkerMsg;
+record RuntimeFailure;
+record Worker;
+record ArtifactIdentity;
+
+proc WorkerProc mailbox bounded(1) {
+    type State = WorkerState;
+    type Msg = WorkerMsg;
+
+    fn init() -> WorkerState ! [] ~ [] @det {
+        return WorkerState;
+    }
+
+    fn step(state: WorkerState, msg: WorkerMsg) -> ProcResult<WorkerState> ! [] ~ [panic] @det {
+        return Continue(WorkerMsg);
+    }
+}
+
+fn source_runtime_type_failure() -> RuntimeFailure ! [] ~ [panic] @det;

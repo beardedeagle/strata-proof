@@ -1,0 +1,224 @@
+{
+  "schema_id": "strata.full_target_0.gap_map.v1",
+  "milestone": "full-target-0",
+  "artifact_kind": "gap_map",
+  "status": "scoping_only",
+  "current_public_claim": "mvp",
+  "current_claim_scope": "single_cluster_admitted_subset",
+  "public_claim_after_full_target_0": "mvp",
+  "full_target_publication_available": false,
+  "source_specs": [
+    "docs/spec/strata_v0.16.0_spec.md",
+    "docs/spec/mantle_v0.12.0_spec.md",
+    "docs/spec/strata_evaluation_harness_v0.3.0_spec.md",
+    "docs/spec/strata_mantle_prototype_mvp_staging_v0.2.0.md",
+    "docs/spec/strata_mantle_milestone_matrix_v0.2.0.md",
+    "docs/roadmap/post-mvp-to-full-target-plan.md"
+  ],
+  "current_evidence_baseline": [
+    "milestones/artifacts/mvp-4/run-result.json",
+    "milestones/artifacts/mvp-4/publication.json",
+    "milestones/reports/mvp-4/conformance-closure.md",
+    "milestones/reports/mvp-4/evidence-index.md"
+  ],
+  "obligation_groups": [
+    {
+      "id": "strata.source-language.identity-types-effects-determinism",
+      "current_status": "partial",
+      "first_owner": "full-target-1",
+      "spec_sources": [
+        "strata_v0.16.0 sections 0, 5, 6, 7, 8, 9, 10, 11, 13"
+      ],
+      "mvp_boundary": "MVP evidence preserves the admitted subset and scenario fixtures; broader source syntax, locality, authority, effects, and determinism coverage remain deferred.",
+      "target_direction": "source-visible distributed operations, references, capabilities, failures, placement, effects, and determinism surfaces"
+    },
+    {
+      "id": "strata.processes-remote-references-ports-protocols-components",
+      "current_status": "partial",
+      "first_owner": "full-target-1",
+      "spec_sources": [
+        "strata_v0.16.0 sections 15, 16, 18"
+      ],
+      "mvp_boundary": "MVP records narrow remote send, remote spawn, artifact admission, and distributed supervision fixtures; ports, protocols, components, and full source-visible declarations are still reserved.",
+      "target_direction": "parseable process, protocol, port, component, exported-boundary, and component-composition evidence"
+    },
+    {
+      "id": "strata.semantic-store-diagnostics-equivalence-edit-plans-tooling-events",
+      "current_status": "deferred",
+      "first_owner": "full-target-2",
+      "spec_sources": [
+        "strata_v0.16.0 section 19",
+        "strata_evaluation_harness_v0.3.0 sections 5, 8, 9, 12, 13"
+      ],
+      "mvp_boundary": "Prototype and MVP artifacts include stable diagnostics for the admitted subset, but not semantic manifests, query responses, semantic diffs, edit plans, edit applications, equivalence witnesses, or tooling-event streams.",
+      "target_direction": "canonical semantic identity and reproducible semantic tooling artifacts"
+    },
+    {
+      "id": "strata.artifacts-policies-repository-provenance-attestation-publication",
+      "current_status": "partial",
+      "first_owner": "full-target-2",
+      "spec_sources": [
+        "strata_v0.16.0 sections 14, 20, 21, 22, 23, 24, 25",
+        "mantle_v0.12.0 sections 23, 31, 32"
+      ],
+      "mvp_boundary": "MVP proves a narrow admitted artifact path and closure attestation, not broad repository fetch, policy admission, schema transition, or publication behavior.",
+      "target_direction": "verified repository fetch, schema validation, typehash validation, trust policy, build policy, provenance, attestation, and publication artifacts"
+    },
+    {
+      "id": "strata.foreign-interfaces-trusted-adapters-unsafe-audit-reproducibility",
+      "current_status": "deferred",
+      "first_owner": "full-target-2",
+      "spec_sources": [
+        "strata_v0.16.0 sections 14, 26, 27"
+      ],
+      "mvp_boundary": "MVP does not claim foreign interface, trusted adapter, unsafe audit, or broad reproducibility-class coverage.",
+      "target_direction": "policy-admitted adapter boundaries, unsafe-audit artifacts, and reproducibility-class evidence"
+    },
+    {
+      "id": "mantle.local-runtime-profiles-progress-resource-effect-drivers-memory-performance",
+      "current_status": "partial",
+      "first_owner": "full-target-3",
+      "spec_sources": [
+        "mantle_v0.12.0 sections 4, 5, 6, 7, 8, 9, 10, 13, 16, 18, 19, 20"
+      ],
+      "mvp_boundary": "MVP has a narrow single-cluster runtime fixture, not full process, scheduler, progress, resource, effect-driver, memory, or performance-envelope evidence.",
+      "target_direction": "declared Mantle runtime profile evidence for accepted and rejected process, resource, effect-driver, progress, and performance surfaces"
+    },
+    {
+      "id": "mantle.distributed-runtime-transport-membership-heartbeat-partition-repository-wire-causality",
+      "current_status": "partial",
+      "first_owner": "full-target-3",
+      "spec_sources": [
+        "mantle_v0.12.0 sections 11, 12, 22, 23, 24, 25, 26, 27, 28, 31, 32"
+      ],
+      "mvp_boundary": "MVP records narrow authenticated transport, membership, partition visibility, and minimal supervision evidence; richer profile behavior and causality remain deferred.",
+      "target_direction": "transport, membership, heartbeat, partition, repository, wire-format, causality, and distributed-supervision evidence"
+    },
+    {
+      "id": "security-profiles-ifc-constant-time-revocation-lease",
+      "current_status": "partial",
+      "first_owner": "full-target-4",
+      "spec_sources": [
+        "strata_v0.16.0 section 17",
+        "mantle_v0.12.0 sections 15, 29"
+      ],
+      "mvp_boundary": "Prototype and MVP prove admitted IFC, checked constant-time, and future-use revocation subsets only.",
+      "target_direction": "broader IFC lattices and policies, backend-bound CT evidence, lease modes, revocation propagation, and explicit non-claims"
+    },
+    {
+      "id": "upgrade-and-migration",
+      "current_status": "rejected",
+      "first_owner": "full-target-5",
+      "spec_sources": [
+        "strata_v0.16.0 section 17.4",
+        "mantle_v0.12.0 sections 15.11, 23.7"
+      ],
+      "mvp_boundary": "Upgrade is outside the MVP claim and must remain rejected until a narrow type-checked upgrade profile is admitted.",
+      "target_direction": "strata.upgrade.v1 declarations, migration compatibility, admission, orchestration, and typed failure evidence"
+    },
+    {
+      "id": "federation-and-cross-cluster-boundaries",
+      "current_status": "rejected",
+      "first_owner": "full-target-6",
+      "spec_sources": [
+        "strata_v0.16.0 sections 11.11, 17.5",
+        "mantle_v0.12.0 sections 15.12, 30"
+      ],
+      "mvp_boundary": "Federation and cross-cluster administrative-domain behavior are outside the MVP claim and must remain rejected.",
+      "target_direction": "strata.dist.federation.v1 policy admission, authority attenuation, cross-cluster transport, IFC, revocation, and typed failure evidence"
+    },
+    {
+      "id": "harness-metrics-oracles-nondeterminism-redaction-publication",
+      "current_status": "partial",
+      "first_owner": "full-target-7",
+      "spec_sources": [
+        "strata_evaluation_harness_v0.3.0 sections 6, 8, 9, 10, 11, 12, 13, 14"
+      ],
+      "mvp_boundary": "The current harness closes prototype and MVP milestones; it does not yet publish full benchmark metrics, oracle results, nondeterminism controls, aggregate reports, redaction policies, or final publication artifacts.",
+      "target_direction": "evaluation run results, metrics, oracle outputs, aggregate reports, redaction, reproducibility, and publication filtering"
+    },
+    {
+      "id": "full-target-publication-closure",
+      "current_status": "not_in_claim",
+      "first_owner": "full-target-7",
+      "spec_sources": [
+        "docs/roadmap/post-mvp-to-full-target-plan.md section 4"
+      ],
+      "mvp_boundary": "The public claim remains MVP after full-target-0.",
+      "target_direction": "closure bundle whose feature declaration, run results, provenance, attestation, redaction, evidence index, and non-claims agree"
+    }
+  ],
+  "deferred_mvp_surfaces": [
+    {
+      "id": "real_distributed_strata_source_syntax",
+      "current_status": "partial",
+      "first_owner": "full-target-1"
+    },
+    {
+      "id": "source_level_protocol_port_component_boundaries",
+      "current_status": "mostly_reserved",
+      "first_owner": "full-target-1"
+    },
+    {
+      "id": "semantic_store_diagnostics_equivalence_edit_plan_tooling",
+      "current_status": "deferred",
+      "first_owner": "full-target-2"
+    },
+    {
+      "id": "artifact_schemas_policies_provenance_attestation_repository_admission",
+      "current_status": "deferred_beyond_narrow_admitted_path",
+      "first_owner": "full-target-2"
+    },
+    {
+      "id": "mantle_runtime_profile_breadth",
+      "current_status": "minimal_single_cluster_evidence",
+      "first_owner": "full-target-3"
+    },
+    {
+      "id": "rich_distributed_supervision_partition_behavior",
+      "current_status": "minimal_single_cluster_evidence",
+      "first_owner": "full-target-3"
+    },
+    {
+      "id": "broader_ifc_profile_coverage",
+      "current_status": "admitted_subsets_only",
+      "first_owner": "full-target-4"
+    },
+    {
+      "id": "broader_constant_time_coverage",
+      "current_status": "admitted_backend_subset_only",
+      "first_owner": "full-target-4"
+    },
+    {
+      "id": "broader_revocation_modes",
+      "current_status": "future_use_denial_only",
+      "first_owner": "full-target-4"
+    },
+    {
+      "id": "upgrade_and_migration",
+      "current_status": "rejected_in_mvp",
+      "first_owner": "full-target-5"
+    },
+    {
+      "id": "federation_and_cross_cluster_boundaries",
+      "current_status": "rejected_in_mvp",
+      "first_owner": "full-target-6"
+    },
+    {
+      "id": "harness_metrics_oracles_nondeterminism_controls_publication_rules",
+      "current_status": "prototype_mvp_closure_only",
+      "first_owner": "full-target-7"
+    },
+    {
+      "id": "full_target_publication",
+      "current_status": "not_in_claim",
+      "first_owner": "full-target-7"
+    }
+  ],
+  "reopening_rules": [
+    "If a post-MVP obligation proves an earlier prototype or MVP claim too broad, the earlier milestone must reopen.",
+    "If a deferred feature is accepted before its first owner milestone supplies evidence, the accepting milestone must fail.",
+    "If an artifact is marked implemented without a committed evidence path, the gap map must be corrected before implementation proceeds.",
+    "If full-target publication language exceeds the feature declaration, full-target-7 must fail."
+  ]
+}

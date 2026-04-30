@@ -1,0 +1,10 @@
+{
+  "schema_id": "strata.mvp_4.run_result.v1",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.mvp-single-cluster.v1",
+  "prototype_7_evidenced": true,
+  "mvp_0_evidenced": true,
+  "mvp_1_evidenced": true,
+  "mvp_2_evidenced": true,
+  "mvp_3_evidenced": true
+}

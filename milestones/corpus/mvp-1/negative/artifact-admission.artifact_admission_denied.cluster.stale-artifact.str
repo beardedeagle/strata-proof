@@ -1,0 +1,8 @@
+module mvp_1_artifact_admission_denied_cluster_stale_artifact;
+
+// mvp-1: artifact-admission.artifact_admission_denied.cluster.stale-artifact
+// scenario: admit_artifact("stale")
+// expected failure: stale-artifact
+record ArtifactAdmissionScenario;
+
+fn reject_stale_artifact() -> U64 ! [] ~ [] @det;

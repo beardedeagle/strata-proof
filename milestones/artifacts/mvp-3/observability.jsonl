@@ -1,0 +1,4 @@
+{"event":"ifc_boundary","locality":"cluster","result":"accepted","boundary":"archive_remote_operation"}
+{"event":"ifc_boundary","locality":"cluster","result":"rejected","failure_class":"ifc_violation"}
+{"event":"ct_boundary","locality":"cluster","backend_model":"mvp-local-rust-interpreter-distributed-boundary-v1","result":"accepted"}
+{"event":"revocation","locality":"cluster","failure_class":"revocation_observed_denied","future_use_allowed":false}

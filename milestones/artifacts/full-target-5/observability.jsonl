@@ -1,0 +1,8 @@
+{"event":"full_target_check","milestone":"full-target-5","check":"upgrade_accept_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-5","check":"upgrade_without_profile_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-5","check":"upgrade_authority_widening_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-5","check":"upgrade_archive_break_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-5","check":"repository_possession_as_upgrade_authority_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-5","check":"protocol_boundary_without_admission_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-5","check":"upgrade_migration_arm_coverage_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-5","check":"upgrade_replay_rejection_success","result":"accepted"}

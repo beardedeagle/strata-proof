@@ -1,0 +1,13 @@
+{
+  "schema_id": "mantle.source_runtime_execution_closure.full-target-7.v1",
+  "full_target_3_run_result_hash": "8184e4a21d12788b48119d0f897f709e4beed9203dd8e89feb9a279af5341ff11fa1bc14cc1dc188d617ab4aeb0dc01f",
+  "source_runtime_execution_hash": "794459644532688b9f63c2d3c67fea69525cb326f9a539a273a4317078ea4ab9eea73c9a3375ca6e02a8b81330d0e80f",
+  "source_runtime_execution_output_hash": "fef289177fc3149978d4223b98284d6222da21b2a85b9ceed4310c13d1b3ce9401332cf45bb3db92c30b9e20756002d5",
+  "provenance_payload_hash": "7fa6955b02eaa970c0c76e68d223bc8beae405d0d8d5df06ad1abd83467233a68ed004d145307dcfa36b78da9b21d644",
+  "provenance_signed_hash": "00013e1a1e4c8c6c4e5fcfa324e375c1e65241de7485afaab86e5be60c5fde3ce8b9ef94206ccede8bf362092ea28a77",
+  "source_runtime_artifact_success": true,
+  "source_runtime_failure_observed": true,
+  "prior_run_result_gate_passed": true,
+  "provenance_binds_source_runtime_artifact": true,
+  "source_runtime_execution_closure_success": true
+}

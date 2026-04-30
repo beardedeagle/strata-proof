@@ -1,0 +1,5 @@
+{
+  "code": "ifc_violation",
+  "severity": "error",
+  "message": "callable `leak` allows an illegal label flow from (secret, validated) to (public, validated)"
+}

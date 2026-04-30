@@ -1,0 +1,8 @@
+module mvp_2_partition_observed_cluster_visible_failure;
+
+// mvp-2: partition.partition_observed.cluster.visible-failure
+// scenario: observe_partition(node_2)
+// expected: partition_observed typed failure, not silent success
+record PartitionScenario;
+
+fn partition_observed_visible_failure() -> U64 ! [] ~ [] @nondet;

@@ -1,0 +1,16 @@
+{"event":"full_target_check","milestone":"full-target-7","check":"prior_full_target_milestones_evidenced_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"closure_attestation_verification_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"source_to_runtime_execution_closure_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"metrics_reproducibility_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"oracle_reproducibility_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"redaction_policy_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"non_claims_explicit_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"publication_boundary_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"recursive_trust_artifact_binding_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"missing_milestone_evidence_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"claim_without_run_result_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"unverifiable_provenance_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"unreproducible_metric_or_oracle_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"redacted_material_included_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"missing_source_runtime_evidence_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-7","check":"known_non_claim_omitted_rejection_success","result":"accepted"}

@@ -1,0 +1,9 @@
+{"event":"federated_spawn","from_cluster":1,"to_cluster":2,"remote_node":2,"remote_process_id":1,"source_operation_record":"FederatedSpawnRequest","source_operation_emitted":true,"artifact_admitted":true,"transport_authenticated":true,"membership_valid":true,"target_process_executed":true,"operation_admitted":true,"source_derived":true}
+{"event":"federation_admission","check":"federation_accept_success","passed":true,"profile":"strata.dist.federation.v1","source_derived":true}
+{"event":"federation_admission","check":"cross_cluster_without_profile_rejection_success","passed":true,"profile":"strata.dist.federation.v1","source_derived":true}
+{"event":"federation_admission","check":"federation_without_policy_rejection_success","passed":true,"profile":"strata.dist.federation.v1","source_derived":true}
+{"event":"federation_admission","check":"cross_cluster_delegation_widening_rejection_success","passed":true,"profile":"strata.dist.federation.v1","source_derived":true}
+{"event":"federation_admission","check":"federation_ifc_rejection_success","passed":true,"profile":"strata.dist.federation.v1","source_derived":true}
+{"event":"federation_admission","check":"federation_revocation_visibility_rejection_success","passed":true,"profile":"strata.dist.federation.v1","source_derived":true}
+{"event":"federation_admission","check":"federation_membership_window_rejection_success","passed":true,"profile":"strata.dist.federation.v1","source_derived":true}
+{"event":"federation_admission","check":"federation_protocol_negotiation_rejection_success","passed":true,"profile":"strata.dist.federation.v1","source_derived":true}

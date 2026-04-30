@@ -1,0 +1,11 @@
+[package]
+name = "mantle-runtime-local"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+mantle-supervisor-plan.workspace = true
+strata-diagnostics.workspace = true
+strata-typed-ir.workspace = true

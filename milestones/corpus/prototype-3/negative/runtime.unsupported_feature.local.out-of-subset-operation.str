@@ -1,0 +1,3 @@
+module bad_runtime;
+
+send_remote(worker, msg);

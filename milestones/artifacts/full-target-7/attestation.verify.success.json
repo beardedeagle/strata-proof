@@ -1,0 +1,5 @@
+{
+  "verification_profile": "full-target.reference-bundle.sha384.v1",
+  "verification_mode": "reference_bundle_with_recursive_closure",
+  "status": "verified"
+}

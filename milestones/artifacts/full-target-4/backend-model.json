@@ -1,0 +1,7 @@
+{
+  "schema_id": "strata.ct.backend_model.full-target-4.v1",
+  "backend_model": "full-target-rust-interpreter-profile-v1",
+  "network_timing_non_claim": true,
+  "attested_profile_requires_evidence": true,
+  "secret_index_rejected": true
+}

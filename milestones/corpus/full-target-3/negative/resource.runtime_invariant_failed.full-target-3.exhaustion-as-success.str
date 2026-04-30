@@ -1,0 +1,34 @@
+module full_target_3_resource_runtime_invariant_failed_full_target_3_exhaustion_as_success_str;
+
+record WorkerMsg;
+record RuntimeFailure;
+record Worker;
+record ArtifactIdentity;
+record RuntimeProfileSuccess { node: U64, fingerprint: String, profile: String };
+record MailboxPressure { sends: U64 };
+record SchedulerBudget { steps: U64 };
+record ResourceLimit { requested: U64, limit: U64 };
+record MembershipEpoch { node: U64, fingerprint: String, profile: String };
+record TransportFrame { node: U64, fingerprint: String, profile: String };
+record HeartbeatProfile { outcome_profile_declared: Bool };
+record PartitionProfileRequest { profile_declared: Bool };
+record PartitionReconciliationRequest { child_node: U64, partition_visible: Bool, reconciliation_required: Bool };
+record RemoteTimeoutRequest { node: U64 };
+record ReconciliationPlan { authority_preserved: Bool, partition_visible: Bool };
+record SupervisionOutcome { duplicate_reported: Bool, failure_visible: Bool };
+record CrossClusterRequest { child_node: U64 };
+record EffectDriverRequestEvidence { authority_present: Bool };
+
+proc WorkerProc mailbox bounded(1) {
+    type State = ResourceLimit;
+    type Msg = WorkerMsg;
+
+    fn init() -> ResourceLimit ! [] ~ [] @det {
+        return ResourceLimit { requested: 2, limit: 1 };
+    }
+
+    fn step(state: ResourceLimit, msg: WorkerMsg) -> ProcResult<ResourceLimit> ! [alloc] ~ [panic] @det {
+        return Continue(ResourceLimit { requested: 2, limit: 1 });
+    }
+}
+

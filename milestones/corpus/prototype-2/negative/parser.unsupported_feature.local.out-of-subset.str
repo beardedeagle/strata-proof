@@ -1,0 +1,3 @@
+module bad_parser;
+
+protocol WorkerProtocol {}

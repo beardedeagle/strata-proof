@@ -1,0 +1,24 @@
+{
+  "schema_id": "strata.full_target_7.run_result.v1",
+  "milestone": "full-target-7",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.full-target.v1",
+  "checks": {
+    "prior_full_target_milestones_evidenced_success": true,
+    "closure_attestation_verification_success": true,
+    "source_to_runtime_execution_closure_success": true,
+    "metrics_reproducibility_success": true,
+    "oracle_reproducibility_success": true,
+    "redaction_policy_success": true,
+    "non_claims_explicit_success": true,
+    "publication_boundary_success": true,
+    "recursive_trust_artifact_binding_success": true,
+    "missing_milestone_evidence_rejection_success": true,
+    "claim_without_run_result_rejection_success": true,
+    "unverifiable_provenance_rejection_success": true,
+    "unreproducible_metric_or_oracle_rejection_success": true,
+    "redacted_material_included_rejection_success": true,
+    "missing_source_runtime_evidence_rejection_success": true,
+    "known_non_claim_omitted_rejection_success": true
+  }
+}

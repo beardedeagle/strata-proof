@@ -1,0 +1,4 @@
+{
+  "schema_id": "strata.full_target.non_claims.v1",
+  "known_non_claims": ["production_sla", "network_constant_time", "arbitrary_live_stack_mutation", "unbounded_federation_transparency"]
+}

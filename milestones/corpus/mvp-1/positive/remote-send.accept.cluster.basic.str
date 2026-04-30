@@ -1,0 +1,9 @@
+module mvp_1_remote_send_accept_cluster_basic;
+
+// mvp-1: remote-send.accept.cluster.basic
+// requires: authenticated transport and admitted RemotePid
+// scenario: remote_send(RemotePid<Worker>, message)
+record WorkerState;
+enum WorkerMsg { Message };
+
+fn remote_send_accept() -> U64 ! [send] ~ [] @nondet;

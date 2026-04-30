@@ -1,0 +1,12 @@
+{
+  "schema_id": "strata.assurance_realization.full-target-2.v1",
+  "milestone": "full-target-2",
+  "realized_claims": ["repository_admission", "semantic_store_query", "semantic_diff", "semantic_edit_application", "equivalence_witness"],
+  "semantic_query_response_hash_sha384": "0ac5bef44908ccc3bebf181ea38e0093e93d56c8614ddf38d4bb854712d6d23f947fc4cbbd9806cb6089870f369b3503",
+  "semantic_diff_hash_sha384": "dc3a2ec0d9de2a11738fb519e75c9835b545b09a1d3f7d7b086e44e7669d3b2f6ce95288fb3cda978653ed1ea11db7db",
+  "semantic_edit_application_hash_sha384": "77fd9ab639c0a6067193ce103f0adea64e0523707f54a9d69d64f781f32965630e5411df3a742fc76394e2d8b80a79ce",
+  "equiv_witness_hash_sha384": "cbafa147810962d836221410c1db49d2f313d08adc111d394a836dfb3da82c62d759ad4fbb021edc510379235c0c0210",
+  "semantic_evidence_bound": true,
+  "stale_semantic_edit_plan_rejected": true,
+  "run_result_hash_sha384": "910c462e2f99af16d68fd102223526fcf60de46b9449e9e3130e843684b5ee075bbb821cbf43bd136128b80684862daf"
+}

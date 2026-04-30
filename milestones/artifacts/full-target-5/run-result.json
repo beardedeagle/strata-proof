@@ -1,0 +1,16 @@
+{
+  "schema_id": "strata.full_target_5.run_result.v1",
+  "milestone": "full-target-5",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.full-target.v1",
+  "checks": {
+    "upgrade_accept_success": true,
+    "upgrade_without_profile_rejection_success": true,
+    "upgrade_authority_widening_rejection_success": true,
+    "upgrade_archive_break_rejection_success": true,
+    "repository_possession_as_upgrade_authority_rejection_success": true,
+    "protocol_boundary_without_admission_rejection_success": true,
+    "upgrade_migration_arm_coverage_rejection_success": true,
+    "upgrade_replay_rejection_success": true
+  }
+}

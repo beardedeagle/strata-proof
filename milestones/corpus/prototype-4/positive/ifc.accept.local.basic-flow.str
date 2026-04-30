@@ -1,0 +1,5 @@
+module ifc_basic;
+
+security ifc;
+
+fn flow(value: Labeled<U64, internal, validated>) -> Labeled<U64, secret, validated> ! [] ~ [] @det ifc pc <= (internal, validated);

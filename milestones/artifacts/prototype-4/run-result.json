@@ -1,0 +1,9 @@
+{
+  "schema_id": "strata.prototype_4.run_result.v1",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.prototype-0.v2",
+  "basic_flow_accept_success": true,
+  "label_preserving_accept_success": true,
+  "illegal_transfer_rejection_success": true,
+  "unsupported_policy_rejection_success": true
+}

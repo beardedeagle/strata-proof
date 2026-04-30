@@ -1,0 +1,6 @@
+module full_target_1_remote_failure_path_success;
+
+record Worker;
+record WorkerMsg;
+
+fn remote_send_reports_success(worker: RemotePid<Worker>, msg: WorkerMsg, authority: Cap<RemoteSend<Worker>>) -> Unit ! [send] ~ [] @nondet;

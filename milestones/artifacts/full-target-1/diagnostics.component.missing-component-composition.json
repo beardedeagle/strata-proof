@@ -1,0 +1,8 @@
+{
+  "schema_id": "strata.full-target-1.diagnostic.v1",
+  "artifact": "diagnostics.component.missing-component-composition.json",
+  "status": "rejected",
+  "expected_code": "feature_declaration_mismatch",
+  "actual_code": "feature_declaration_mismatch",
+  "message_hash_sha384": "fb647bc9042c18deb8822028765d56f4c566916303d23c4698d71ff0611e7c89a09b98b4d717bbd782cfdaad5c45a91c"
+}

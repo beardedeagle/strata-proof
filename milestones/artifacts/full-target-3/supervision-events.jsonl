@@ -1,0 +1,2 @@
+{"event":"distributed_supervision","partition_visible":true,"reconciliation_required":true}
+{"event":"duplicate_survival","runtime_invariant_rejected":true,"failure_visible":true}

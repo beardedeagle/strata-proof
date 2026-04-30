@@ -1,0 +1,7 @@
+module full_target_7_publication_attestation_verification_failed_full_target_7_unverifiable_provenance_str;
+
+record PublicationBundle { claim_label: String, artifact_set: String, requires_provenance: Bool, requires_attestation: Bool, requires_source_runtime: Bool, requires_exact_publication_artifacts: Bool };
+record EvidenceIndex;
+record RedactionPolicy;
+record PublicationFailure { failure_kind: String, evidence_key: String, milestone: String, artifact: String, tamper_field: String, non_claim: String, redaction_class: String, expected_milestone_count: U64, observed_milestone_count: U64, run_result_checks_present: Bool, metric_payload_hash: String, oracle_results_hash: String, redaction_probe: String, source_runtime_execution_closure_hash: String, includes_required_non_claim: Bool, material_hash: String };
+ct profile strata.ct.attested.v1 backend full-target-rust-interpreter-profile-v1;

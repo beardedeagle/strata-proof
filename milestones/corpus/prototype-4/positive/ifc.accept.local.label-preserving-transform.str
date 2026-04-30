@@ -1,0 +1,5 @@
+module ifc_preserve;
+
+security ifc;
+
+fn preserve(value: Labeled<U64, secret, validated>) -> Labeled<U64, secret, validated> ! [] ~ [] @det ifc pc <= (internal, validated);

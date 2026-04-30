@@ -1,0 +1,6 @@
+{
+  "schema_id": "strata.build_policy_summary.full-target-2.v1",
+  "policy_denial_rejected": true,
+  "typehash_mismatch_rejected": true,
+  "schema_catalog_required": true
+}

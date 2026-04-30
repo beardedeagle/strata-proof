@@ -1,0 +1,12 @@
+module runtime_panic_no_replay;
+
+record WorkerState;
+enum WorkerMsg { Crash };
+
+proc Worker mailbox bounded(4) {
+    type State = WorkerState;
+    type Msg = WorkerMsg;
+
+    fn init() -> WorkerState ! [] ~ [] @det;
+    fn step(state: WorkerState, msg: WorkerMsg) -> ProcResult<WorkerState> ! [send] ~ [panic] @nondet;
+}

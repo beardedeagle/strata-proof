@@ -1,0 +1,9 @@
+{
+  "schema_id": "strata.prototype_5.run_result.v1",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.prototype-0.v2",
+  "branchless_accept_success": true,
+  "table_free_accept_success": true,
+  "secret_branch_rejection_success": true,
+  "backend_mismatch_rejection_success": true
+}

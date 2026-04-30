@@ -1,0 +1,11 @@
+module full_target_1_remote_source_accept;
+
+record Worker;
+record WorkerMsg;
+record ArtifactIdentity;
+record RemoteFailure;
+
+remote worker_ref: RemotePid<Worker> requires Cap<RemoteSend<Worker>> artifact ArtifactIdentity;
+
+fn remote_send_accept(worker: RemotePid<Worker>, msg: WorkerMsg, authority: Cap<RemoteSend<Worker>>) -> Result<Unit, RemoteFailure> ! [send] ~ [] @nondet;
+fn remote_spawn_accept(authority: Cap<RemoteSpawn<Worker>>, artifact: ArtifactIdentity) -> Result<RemotePid<Worker>, RemoteFailure> ! [spawn] ~ [] @nondet;

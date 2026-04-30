@@ -1,0 +1,16 @@
+{
+  "schema_id": "strata.full_target_0.run_result.v1",
+  "milestone": "full-target-0",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.full-target.v1",
+  "checks": {
+    "scoping_artifacts_present_success": true,
+    "mvp_baseline_evidenced_success": true,
+    "required_specs_mapped_success": true,
+    "deferred_surface_owner_coverage_success": true,
+    "claim_ledger_publication_guard_success": true,
+    "scope_lock_blocks_broadening_success": true,
+    "reports_preserve_boundary_success": true,
+    "full_target_publication_guardrail_success": true
+  }
+}

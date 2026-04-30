@@ -1,0 +1,19 @@
+{
+  "schema_id": "strata.feature_declaration.prototype-0.v2",
+  "kind": "feature_declaration",
+  "hash_subject_format": "scbor-v1",
+  "implementation_label": "Prototype-local implementation",
+  "reference_language": "Rust",
+  "runtime_label": "mantle-runtime-local",
+  "supported_claim_families": ["core_integrity_claims", "confidentiality_claims", "side_channel_claims", "revocable_authority_claims"],
+  "rejected_claim_families": ["distributed_trust_claims"],
+  "ifc_profile": "prototype.local-ifc-v1",
+  "constant_time_backend_model": "prototype-local-rust-interpreter-v1",
+  "revocation_mode": "prototype.local-future-use-lease-v1",
+  "archive_format": "scbor-v1",
+  "source_content_type": "text/x-strata",
+  "attestation_profile": "prototype.integrity.sha384.v1",
+  "local_only": true,
+  "remote_support": false,
+  "canonical_hash_sha384": "98b35f46b14a9c15792dc62fb56640276a84bf43b2003dacd124f0b7127f83d584ca62f93d0859d0a6f065895e746983"
+}

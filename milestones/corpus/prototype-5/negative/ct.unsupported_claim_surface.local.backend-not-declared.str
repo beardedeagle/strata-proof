@@ -1,0 +1,6 @@
+module ct_backend_mismatch;
+
+security ifc;
+
+// backend: undeclared-backend-v0
+fn ct_backend_mismatch(secret: Labeled<U64, secret, validated>) -> Labeled<U64, secret, validated> ! [mut] ~ [] @det @constant_time(checked) ifc pc <= (internal, validated) { return secret; }

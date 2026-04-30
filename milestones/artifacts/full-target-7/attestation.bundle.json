@@ -1,0 +1,25 @@
+{
+  "schema_id": "strata.attestation_bundle.full-target.v1",
+  "kind": "attestation_bundle",
+  "hash_subject_format": "scbor-v1",
+  "verification_mode": "reference_bundle",
+  "provenance_payload_hash": "7fa6955b02eaa970c0c76e68d223bc8beae405d0d8d5df06ad1abd83467233a68ed004d145307dcfa36b78da9b21d644",
+  "provenance_signed_hash": "00013e1a1e4c8c6c4e5fcfa324e375c1e65241de7485afaab86e5be60c5fde3ce8b9ef94206ccede8bf362092ea28a77",
+  "semantic_manifest_hash": "341cad76f543be60a651680beccb5b0c3f2c88d38950c13590922ae1aa4002b2dbe0379f9d439f91a08f77b0755cd713",
+  "authority_manifest_hash": "ada53bc5c5ec97e3687afe2986f45739a327b2133f6562fa0240c4d19e497fc0d4025dbebd429baf5ffcb0a4cd7b0b22",
+  "protocol_manifest_hash": "539b19bd2283284eda9125cd38693189d6de3c12a0202c4d110fca15396ad030d377f8196a3deb1cfa552767e346d8ba",
+  "unsafe_audit_hash": "89b8eef2fc94f627f133583cd7c35c0f597e83c825534fad72b5f3957479d25f4fd7154172945045422abe8579415d21",
+  "assurance_summary_hash": "f84a1add13b3a6f85a8ec70cbc433ff8bd334dd3b096ef787e5182369cdb3782c2e79234415fb0bdf422c4583167053b",
+  "assurance_realization_hash": "a65b98e7e05069045a28aca24d989e209343611eafbe7788004b3f7f3819abc116d7728cbe8be42c54fb1b4f4a169dfb",
+  "required_companion_artifacts": ["aggregate_report", "assurance_realization", "assurance_summary", "authority_manifest", "build_policy", "closure_root", "component_composition", "evidence_index", "feature_declaration", "federation_policy", "metric_payload", "non_claims", "oracle_results", "protocol_manifest", "provenance", "publication_bundle", "recursive_trust_byte_bindings", "redaction_policy", "run_results", "runtime_feature_declaration", "schema_transition", "semantic_manifest", "source_runtime_execution", "source_runtime_execution_closure", "trust_policy"],
+  "companion_artifact_hashes": [
+    {"name": "source_runtime_execution", "hash": "fef289177fc3149978d4223b98284d6222da21b2a85b9ceed4310c13d1b3ce9401332cf45bb3db92c30b9e20756002d5"},
+    {"name": "source_runtime_execution_closure", "hash": "d8ee3fd7a43a85d7bbeeed787590039ecce895c1d1e46329abed5c783e278fb9a75ac4729b549fcc4bdca4e2bf0149c1"}
+  ],
+  "signatures": [
+    {"profile_id": "full-target.reference-bundle.sha384.v1", "key_id": "full-target-attestation-key", "signed_object_hash": "d4549f22fdda5a9346a8264747270b66fbc1d3f0fc6c0df8a227e636dd3195f4990feaef0667ea71c69a5994dbf811b5"}
+  ],
+  "attestation_payload_hash": "d4549f22fdda5a9346a8264747270b66fbc1d3f0fc6c0df8a227e636dd3195f4990feaef0667ea71c69a5994dbf811b5",
+  "attestation_signed_hash": "8f7c6fc9ca4f6e36d2f4b0f42dc7a86870be96473019b746de333b7bff54bd819c21b5095a798085c3b2877246bb65dd",
+  "canonical_hash_sha384": "8f7c6fc9ca4f6e36d2f4b0f42dc7a86870be96473019b746de333b7bff54bd819c21b5095a798085c3b2877246bb65dd"
+}

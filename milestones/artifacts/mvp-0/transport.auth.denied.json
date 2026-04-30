@@ -1,0 +1,7 @@
+{
+  "schema_id": "strata.mvp_0.transport_auth.v1",
+  "status": "rejected",
+  "result": "transport_auth_failed",
+  "profile": "mantle.transport.strict.mtls-local.v1",
+  "reason": "unauthenticated_peer"
+}

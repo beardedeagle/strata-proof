@@ -1,0 +1,7 @@
+{
+  "status": "rejected",
+  "evidence_claim": "revocation_observed_denied",
+  "runtime_error_kind": "revoked_lease",
+  "capability_kind": "SpawnCapability",
+  "boundary_kind": "authority_denied"
+}

@@ -1,0 +1,8 @@
+module mvp_2_supervision_accept_cluster_distributed_baseline;
+
+// mvp-2: supervision.accept.cluster.distributed-baseline
+// scenario: distributed_supervise(node_2_worker)
+// expected: distributed-baseline supervision observes remote child partition
+record DistributedSupervisorScenario;
+
+fn distributed_supervision_baseline() -> U64 ! [] ~ [] @nondet;

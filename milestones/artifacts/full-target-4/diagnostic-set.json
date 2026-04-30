@@ -1,0 +1,5 @@
+{
+  "schema_id": "strata.security_diagnostic_set.full-target-4.v1",
+  "diagnostics": ["ifc_violation", "unsupported_claim_surface", "constant_time_violation", "attestation_verification_failed", "revocation_observed_denied"],
+  "all_security_rejections_checked": true
+}

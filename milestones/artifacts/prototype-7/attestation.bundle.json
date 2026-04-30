@@ -1,0 +1,10 @@
+{
+  "schema_id": "strata.attestation_bundle.prototype-1.v1",
+  "kind": "attestation_bundle",
+  "hash_subject_format": "scbor-v1",
+  "verification_profile": "prototype.integrity.sha384.v1",
+  "payload_hash": "98b35f46b14a9c15792dc62fb56640276a84bf43b2003dacd124f0b7127f83d584ca62f93d0859d0a6f065895e746983",
+  "provenance_hash": "093ac07b4c5c0728b680554e3b49bec2a70e407e63d864f7c2ed9fccdf180b0b7cc3b6cc3ef46029c7fd857798d273d9",
+  "binding_hash": "80c8aeeaa052ff8de9c4570b47b7f65aec6214e459f5531148c594a7139ab001d44f3a43691e0042e73da573a0962c16",
+  "canonical_hash_sha384": "4f3a47d75668403f9c7102275351e37078156516cb87d696128dfff75c33ce6a3e6f51be266fb34dd08e132dbe1755c8"
+}

@@ -1,0 +1,8 @@
+module mvp_0_transport_auth_failed_cluster_unauthenticated_peer;
+
+// mvp-0: transport.transport_auth_failed.cluster.unauthenticated-peer
+// scenario: remote_transport node_1 -> unauthenticated_peer
+// expected failure: unauthenticated-peer
+record TransportScenario;
+
+fn reject_unauthenticated_peer() -> U64 ! [] ~ [] @det;

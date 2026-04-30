@@ -1,0 +1,5 @@
+{
+  "schema_id": "mantle.heartbeat_profile.full-target-3.v1",
+  "profile": "mantle.heartbeat.observed-causal.v1",
+  "suppression_rejected": true
+}

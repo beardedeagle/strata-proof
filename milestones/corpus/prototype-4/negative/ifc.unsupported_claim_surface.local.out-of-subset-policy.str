@@ -1,0 +1,5 @@
+module ifc_policy_out_of_subset;
+
+security ifc;
+
+fn unsupported(value: Labeled<U64, topsecret, validated>) -> Labeled<U64, secret, validated> ! [] ~ [] @det ifc pc <= (internal, validated);

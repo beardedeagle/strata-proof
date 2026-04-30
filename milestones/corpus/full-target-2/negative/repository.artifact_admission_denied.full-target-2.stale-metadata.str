@@ -1,0 +1,16 @@
+module full_target_2_repository_artifact_admission_denied_full_target_2_stale_metadata_str;
+
+security ifc;
+record Worker;
+record ArtifactIdentity;
+record Evidence;
+record Failure;
+record PolicyTicket;
+
+remote worker: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>> artifact ArtifactIdentity;
+protocol WorkerProtocol requires Cap<ProtocolBoundary<Worker>>;
+port WorkerPort protocol WorkerProtocol requires Cap<PortConnect<Worker>>;
+component WorkerComponent exports WorkerPort requires Cap<ComponentExport<Worker>>;
+record StaleArtifactMetadata;
+remote stale_worker: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>> artifact StaleArtifactMetadata;
+fn stale_metadata_presented_as_current(artifact: Archive<StaleArtifactMetadata>, worker: RemotePid<Worker>, cap: Cap<RemoteSpawn<Worker>>) -> Result<RemotePid<Worker>, Failure> ! [spawn] ~ [panic] @nondet;

@@ -1,0 +1,19 @@
+{
+  "schema_id": "strata.feature_declaration.full-target.v1",
+  "kind": "feature_declaration",
+  "hash_subject_format": "scbor-v1",
+  "implementation_label": "full-target-3 implementation",
+  "reference_language": "Rust",
+  "runtime_label": "mantle-runtime-full-target-3",
+  "supported_claim_families": ["core_integrity_claims", "distributed_trust_claims", "performance_claims"],
+  "rejected_claim_families": ["confidentiality_claims", "side_channel_claims", "revocable_authority_claims", "upgrade_claims", "federation_claims"],
+  "ifc_profile": "full-target.broader-ifc-v1",
+  "constant_time_backend_model": "full-target-rust-interpreter-profile-v1",
+  "revocation_mode": "full-target.causal-revocation-v1",
+  "archive_format": "scbor-v1",
+  "source_content_type": "text/x-strata",
+  "attestation_profile": "full-target.reference-bundle.sha384.v1",
+  "local_only": false,
+  "remote_support": true,
+  "canonical_hash_sha384": "6627235c4ffb77ee5b81d88833be8e706006a52837e450a08af00263f3c27764bbc37dffea7e82f733d2ec5737ba68e2"
+}

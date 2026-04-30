@@ -1,0 +1,34 @@
+module full_target_3_effect_driver_authority_denied_full_target_3_denial_hidden_str;
+
+record WorkerMsg;
+record RuntimeFailure;
+record Worker;
+record ArtifactIdentity;
+record RuntimeProfileSuccess { node: U64, fingerprint: String, profile: String };
+record MailboxPressure { sends: U64 };
+record SchedulerBudget { steps: U64 };
+record ResourceLimit { requested: U64, limit: U64 };
+record MembershipEpoch { node: U64, fingerprint: String, profile: String };
+record TransportFrame { node: U64, fingerprint: String, profile: String };
+record HeartbeatProfile { outcome_profile_declared: Bool };
+record PartitionProfileRequest { profile_declared: Bool };
+record PartitionReconciliationRequest { child_node: U64, partition_visible: Bool, reconciliation_required: Bool };
+record RemoteTimeoutRequest { node: U64 };
+record ReconciliationPlan { authority_preserved: Bool, partition_visible: Bool };
+record SupervisionOutcome { duplicate_reported: Bool, failure_visible: Bool };
+record CrossClusterRequest { child_node: U64 };
+record EffectDriverRequestEvidence { authority_present: Bool };
+
+proc WorkerProc mailbox bounded(1) {
+    type State = EffectDriverRequestEvidence;
+    type Msg = WorkerMsg;
+
+    fn init() -> EffectDriverRequestEvidence ! [] ~ [] @det {
+        return EffectDriverRequestEvidence { authority_present: false };
+    }
+
+    fn step(state: EffectDriverRequestEvidence, msg: WorkerMsg) -> ProcResult<EffectDriverRequestEvidence> ! [send] ~ [panic] @det {
+        return Continue(EffectDriverRequestEvidence { authority_present: false });
+    }
+}
+

@@ -1,0 +1,15 @@
+{"event":"full_target_check","milestone":"full-target-2","check":"repository_admission_accept_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"semantic_evidence_bound_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"semantic_equivalence_witness_bound_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"semantic_diff_bound_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"unsigned_artifact_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"stale_artifact_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"typehash_mismatch_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"repository_possession_as_execution_authority_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"policy_denial_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"stale_semantic_edit_plan_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"authority_manifest_match_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"authority_manifest_mismatch_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"protocol_manifest_mismatch_rejection_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"diagnostic_set_catalog_coverage_success","result":"accepted"}
+{"event":"full_target_check","milestone":"full-target-2","check":"diagnostic_set_without_catalog_rejection_success","result":"accepted"}

@@ -1,0 +1,5 @@
+module full_target_1_pseudo_statement_masquerading_as_source;
+
+record WorkerMsg;
+
+send_remote(worker_ref, WorkerMsg);

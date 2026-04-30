@@ -1,0 +1,6 @@
+{
+  "schema_id": "strata.trust_policy_summary.full-target-2.v1",
+  "repository_possession_is_not_authority": true,
+  "authority_manifest_mismatch_rejected": true,
+  "attestation_required": true
+}

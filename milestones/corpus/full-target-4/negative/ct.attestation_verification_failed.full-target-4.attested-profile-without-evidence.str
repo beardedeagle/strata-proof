@@ -1,0 +1,4 @@
+module full_target_4_ct_attestation_verification_failed_full_target_4_attested_profile_without_evidence_str;
+
+record CtEvidence;
+ct profile strata.ct.attested.v1 backend full-target-rust-interpreter-profile-v1;

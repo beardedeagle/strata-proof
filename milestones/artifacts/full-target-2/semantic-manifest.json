@@ -1,0 +1,13 @@
+{
+  "schema_id": "strata.semantic_manifest.full-target-2.v1",
+  "source_identity_sha384": "8b3d14db792aaf14720013ca9d8eb30a3cf48cd6b7929c288f0da9958e2a6db18e4973ffc0ef35557e437f8a16db8f97",
+  "formatted_source_hash_sha384": "1d581122dcfa33161a58ba293923fc4389f469285587d43dc23308e57af6d26deb8daa1b2774eb1a882a7729ef7cf584",
+  "parse_diagnostic_count": 0,
+  "lowering_diagnostic_count": 0,
+  "callable_count": 2,
+  "remote_count": 1,
+  "protocol_count": 1,
+  "port_count": 1,
+  "component_count": 1,
+  "run_result_hash_sha384": "910c462e2f99af16d68fd102223526fcf60de46b9449e9e3130e843684b5ee075bbb821cbf43bd136128b80684862daf"
+}

@@ -1,0 +1,5 @@
+{
+  "schema_id": "mantle.transport_profile.full-target-3.v1",
+  "profile": "mantle.transport.strict.mtls-local.v1",
+  "downgrade_rejected": true
+}

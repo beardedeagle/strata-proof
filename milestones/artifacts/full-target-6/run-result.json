@@ -1,0 +1,16 @@
+{
+  "schema_id": "strata.full_target_6.run_result.v1",
+  "milestone": "full-target-6",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.full-target.v1",
+  "checks": {
+    "federation_accept_success": true,
+    "cross_cluster_without_profile_rejection_success": true,
+    "federation_without_policy_rejection_success": true,
+    "cross_cluster_delegation_widening_rejection_success": true,
+    "federation_ifc_rejection_success": true,
+    "federation_revocation_visibility_rejection_success": true,
+    "federation_membership_window_rejection_success": true,
+    "federation_protocol_negotiation_rejection_success": true
+  }
+}

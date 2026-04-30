@@ -1,0 +1,56 @@
+{
+  "applicability": "machine_applicable",
+  "atomicity": "all_or_nothing",
+  "base_semantic_manifest_hash": "4deac44c1047f3e7564ff694514804669e8b9450135db341a0732972d020fde01d63c1bdea6b7d32b8d1029f88946206",
+  "base_source_hash_sha384": "873c4a426514cb3df7b723902d8356172eaba34169c6b2f27efa72c60af57e6753fd737251a6a64dbd1a5c1f097e9cc3",
+  "expected_delta_hash": "6dcf9f45a008ca00b48f2ba4f22b87f51432220fdc97cab0612d55bea454ebcd7168df9480a58c3d57249bcaa4e7113f",
+  "proposed_text_edits": [
+    {
+      "base_source_hash_sha384": "873c4a426514cb3df7b723902d8356172eaba34169c6b2f27efa72c60af57e6753fd737251a6a64dbd1a5c1f097e9cc3",
+      "operation": "replace_document",
+      "replacement_text": "module full_target_2_semantic_evidence_accept_full_target_2_bound_manifest_query_diff_edit_str;\n\nsecurity ifc;\nrecord Worker;\nrecord ArtifactIdentity;\nrecord Evidence;\nrecord Failure;\nrecord PolicyTicket;\n\nremote worker: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>> artifact ArtifactIdentity;\nprotocol WorkerProtocol requires Cap<ProtocolBoundary<Worker>>;\nport WorkerPort protocol WorkerProtocol requires Cap<PortConnect<Worker>>;\ncomponent WorkerComponent exports WorkerPort requires Cap<ComponentExport<Worker>>;\nfn semantic_query(ticket: PolicyTicket, worker: RemotePid<Worker>, cap: Cap<RemoteSpawn<Worker>>) -> Result<RemotePid<Worker>, Failure> ! [spawn] ~ [panic] @nondet;\nfn semantic_edit_plan(base: Evidence) -> Evidence ! [] ~ [] @det;\n",
+      "replacement_text_hash_sha384": "8f9c9769fb38432f628a70ba2c1fbc8da94aa38bbf20e11ce556549936fb291b778d5d1e45b60dcc0352ce762db28f2e"
+    }
+  ],
+  "query_request_hash": "97473c310d95b808b0f60b35b1356abbf6e7c8cd79f96aa5290d46a561b4fa9ea3f9e0e8c9ca376060b66e03f5cfc316",
+  "read_set": [
+    "31b01d513550bb9d4837da93f43971374ef9e8584e31104f106ec24a4c130f2ca36cb21f6e637257e41166132f843358",
+    "6e1c3321889c1aba54f090b40b582856fd4728c396b372097be1d22c0a291c2603bb69919c8c445735351da4194bd3d6",
+    "58a2a1f43a898be213d7cbfb4b2125ee2bec478601979c8972b4abfde075b975ac7f713996d39e62aac22bfcd9ef5170",
+    "169f9afe0ef833331a69f7829d6dedaf74a7bcc974c610d59ea2cb6180f35f7c0f54d273104f6325f1f83c28608c1a2d",
+    "2ee914d8d394ee8ea97ce6c8cc0fcad6b7e0fd3f5b7a5b99343fa123ab3f477888c0a726be9495d2915a6e31e8608854",
+    "251dd17ca17d0a9838c25221efed8265a9b9ce1aae4799dfb9fa6278db81371ec969b018d8c03cc2b6ee0158ffa88539",
+    "71d8dafaf9c6f58162c7db2f74f1730be7a6040f4f6cd0fcbee7f54560f978633820b9db4f76a0178d58830f5d143b31",
+    "3853c05fa738474cfd6f2db5f88306086353dea46d22f756e9fb24bdf7c5368518f27d4e6a483f59bd01889b311b3add",
+    "42507a437f7ffcd545b2f53c6fe00057eb5e6c0b8e3df3900cd4be4f8db4646ca444d125dfe878c0a0fa182440786306",
+    "7da0f7066167184f1a2490c2b5c84a8d147cb5d5e2d8f9072a0776c292599c6a5d48dde2e4ab66c84305d77237e44251"
+  ],
+  "rebase_policy": "manual",
+  "required_equivalence_level": "typed-ir-authority-paths",
+  "requires_equivalence_witness": true,
+  "schema_id": "strata.semantic_edit_plan.full-target-2.v1",
+  "stale_snapshot_behavior": "reject",
+  "target_formatted_source_hash_sha384": "1d581122dcfa33161a58ba293923fc4389f469285587d43dc23308e57af6d26deb8daa1b2774eb1a882a7729ef7cf584",
+  "target_semantic_manifest_hash": "8b3d14db792aaf14720013ca9d8eb30a3cf48cd6b7929c288f0da9958e2a6db18e4973ffc0ef35557e437f8a16db8f97",
+  "target_source_hash_sha384": "8f9c9769fb38432f628a70ba2c1fbc8da94aa38bbf20e11ce556549936fb291b778d5d1e45b60dcc0352ce762db28f2e",
+  "transformations": [
+    {
+      "affected_edges": 4,
+      "operation": "bind_authority_query_results",
+      "query_kind": "FindAuthorityPath"
+    }
+  ],
+  "write_set": [
+    "f3215a7052a83f726bd9f2afcb7a61ba947d7b01af5fc0a9c994f5128d514942cd8d97c2bc39e13cc22d42c7817a39a1",
+    "1388630d994d87183a72bd284618c16abe96189a2bf557df14cf23e8e019147bdf32f8a8667b481b6514b2a589aba50e",
+    "6e1c3321889c1aba54f090b40b582856fd4728c396b372097be1d22c0a291c2603bb69919c8c445735351da4194bd3d6",
+    "58a2a1f43a898be213d7cbfb4b2125ee2bec478601979c8972b4abfde075b975ac7f713996d39e62aac22bfcd9ef5170",
+    "169f9afe0ef833331a69f7829d6dedaf74a7bcc974c610d59ea2cb6180f35f7c0f54d273104f6325f1f83c28608c1a2d",
+    "2ee914d8d394ee8ea97ce6c8cc0fcad6b7e0fd3f5b7a5b99343fa123ab3f477888c0a726be9495d2915a6e31e8608854",
+    "251dd17ca17d0a9838c25221efed8265a9b9ce1aae4799dfb9fa6278db81371ec969b018d8c03cc2b6ee0158ffa88539",
+    "71d8dafaf9c6f58162c7db2f74f1730be7a6040f4f6cd0fcbee7f54560f978633820b9db4f76a0178d58830f5d143b31",
+    "3853c05fa738474cfd6f2db5f88306086353dea46d22f756e9fb24bdf7c5368518f27d4e6a483f59bd01889b311b3add",
+    "42507a437f7ffcd545b2f53c6fe00057eb5e6c0b8e3df3900cd4be4f8db4646ca444d125dfe878c0a0fa182440786306",
+    "7da0f7066167184f1a2490c2b5c84a8d147cb5d5e2d8f9072a0776c292599c6a5d48dde2e4ab66c84305d77237e44251"
+  ]
+}

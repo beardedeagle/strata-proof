@@ -1,0 +1,5 @@
+{
+  "schema_id": "strata.schema_catalog.full-target-2.v1",
+  "accepted_schema_ids": ["strata.semantic_manifest.full-target-2.v1", "strata.authority_manifest.full-target-2.v1", "strata.protocol_manifest.full-target-2.v1", "strata.component_composition.full-target-2.v1", "strata.semantic_query_request.full-target-2.v1", "strata.semantic_query_response.full-target-2.v1", "strata.semantic_diff.full-target-2.v1", "strata.semantic_edit_plan.full-target-2.v1", "strata.semantic_edit_application.full-target-2.v1", "strata.equiv_witness.full-target-2.v1"],
+  "run_result_hash_sha384": "910c462e2f99af16d68fd102223526fcf60de46b9449e9e3130e843684b5ee075bbb821cbf43bd136128b80684862daf"
+}

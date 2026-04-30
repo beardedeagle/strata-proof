@@ -1,0 +1,10 @@
+module mvp_3_ifc_reject_cluster_illegal_remote_label_transfer;
+
+security ifc;
+
+// mvp-3: ifc.reject.cluster.illegal-remote-label-transfer
+// scenario: send_labeled_archive(node_2, illegal_declassification_payload)
+// expected failure: illegal-remote-label-transfer
+record LabeledArchiveScenario;
+
+fn reject_illegal_remote_label_transfer(value: Labeled<U64, secret, validated>) -> Labeled<U64, public, validated> ! [] ~ [] @det ifc pc <= (secret, validated);

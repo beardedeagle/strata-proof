@@ -1,0 +1,67 @@
+module full_target_5_upgrade_runtime_invariant_failed_full_target_5_replay_accepted_messages_as_recovery_str;
+
+record Worker;
+record WorkerMsg;
+record Idle { cfg: U64 };
+record Draining { pending: U64 };
+record IdleV2 { cfg: U64 };
+record DrainingV2 { pending: U64 };
+
+proc WorkerIdleProc mailbox bounded(1) {
+    type State = Idle;
+    type Msg = WorkerMsg;
+
+    fn init() -> Idle ! [] ~ [] @det {
+        return Idle { cfg: 7 };
+    }
+
+    fn step(state: Idle, msg: WorkerMsg) -> ProcResult<Idle> ! [] ~ [panic] @det {
+        return Continue(state);
+    }
+}
+
+proc WorkerDrainingProc mailbox bounded(1) {
+    type State = Draining;
+    type Msg = WorkerMsg;
+
+    fn init() -> Draining ! [] ~ [] @det {
+        return Draining { pending: 3 };
+    }
+
+    fn step(state: Draining, msg: WorkerMsg) -> ProcResult<Draining> ! [] ~ [panic] @det {
+        return Continue(state);
+    }
+}
+
+proc WorkerIdleV2Proc mailbox bounded(1) {
+    type State = IdleV2;
+    type Msg = WorkerMsg;
+
+    fn init() -> IdleV2 ! [] ~ [] @det {
+        return IdleV2 { cfg: 0 };
+    }
+
+    fn step(state: IdleV2, msg: WorkerMsg) -> ProcResult<IdleV2> ! [] ~ [panic] @det {
+        return Continue(state);
+    }
+}
+
+proc WorkerDrainingV2Proc mailbox bounded(1) {
+    type State = DrainingV2;
+    type Msg = WorkerMsg;
+
+    fn init() -> DrainingV2 ! [] ~ [] @det {
+        return DrainingV2 { pending: 0 };
+    }
+
+    fn step(state: DrainingV2, msg: WorkerMsg) -> ProcResult<DrainingV2> ! [] ~ [panic] @det {
+        return Continue(state);
+    }
+}
+
+supervisor WorkerUpgradeSupervisor root WorkerIdleProc child WorkerDrainingProc on node 2 strategy one_for_one partition visible reconciliation required;
+
+upgrade Worker from v1 to v2 profile strata.upgrade.v1 requires state in {Idle, Draining} ! [mut] ~ [] @det repository admitted archive compatible authority narrowed protocol admitted replay accepted-messages {
+    Idle(old) => IdleV2 { cfg: old.cfg }
+    Draining(old) => DrainingV2 { pending: old.pending }
+}

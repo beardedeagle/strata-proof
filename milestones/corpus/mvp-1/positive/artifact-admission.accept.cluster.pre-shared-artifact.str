@@ -1,0 +1,9 @@
+module mvp_1_artifact_admission_accept_cluster_pre_shared_artifact;
+
+// mvp-1: artifact-admission.accept.cluster.pre-shared-artifact
+// artifact: signed, fresh, policy-admitted
+// scenario: admit_artifact("mvp-1-worker")
+// expected: pre-shared-artifact accepted
+record ArtifactAdmissionScenario;
+
+fn artifact_admission_accept() -> U64 ! [] ~ [] @det;

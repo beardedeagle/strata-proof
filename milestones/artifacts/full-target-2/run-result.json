@@ -1,0 +1,23 @@
+{
+  "schema_id": "strata.full_target_2.run_result.v1",
+  "milestone": "full-target-2",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.full-target.v1",
+  "checks": {
+    "repository_admission_accept_success": true,
+    "semantic_evidence_bound_success": true,
+    "semantic_equivalence_witness_bound_success": true,
+    "semantic_diff_bound_success": true,
+    "unsigned_artifact_rejection_success": true,
+    "stale_artifact_rejection_success": true,
+    "typehash_mismatch_rejection_success": true,
+    "repository_possession_as_execution_authority_rejection_success": true,
+    "policy_denial_rejection_success": true,
+    "stale_semantic_edit_plan_rejection_success": true,
+    "authority_manifest_match_success": true,
+    "authority_manifest_mismatch_rejection_success": true,
+    "protocol_manifest_mismatch_rejection_success": true,
+    "diagnostic_set_catalog_coverage_success": true,
+    "diagnostic_set_without_catalog_rejection_success": true
+  }
+}

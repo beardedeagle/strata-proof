@@ -1,0 +1,8 @@
+{
+  "schema_id": "strata.full-target-1.diagnostic.v1",
+  "artifact": "diagnostics.syntax.pseudo-statement-masquerading-as-source.json",
+  "status": "rejected",
+  "expected_code": "unsupported_feature",
+  "actual_code": "unsupported_feature",
+  "message_hash_sha384": "724718fd0336eb62ef5d2cecdf16410350448788050e44d047f9e82697150a21b5e6e476ea2f1892bac6b29cf0833855"
+}

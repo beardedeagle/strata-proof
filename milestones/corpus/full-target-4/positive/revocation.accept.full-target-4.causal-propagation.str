@@ -1,0 +1,32 @@
+module full_target_4_revocation_accept_full_target_4_causal_propagation_str;
+
+security ifc;
+record Worker;
+record WorkerMsg;
+record ArtifactIdentity;
+record Evidence;
+record Failure;
+record PolicyTicket;
+record IfcBoundaryRequest { node: U64, archive_boundary_preserved: Bool };
+record CtBackendRequest { node: U64, backend: String };
+record RevocationPropagationRequest { capability_id: U64, acknowledged_node_one: Bool, acknowledged_node_two: Bool };
+record RevocationUseRequest { capability_id: U64 };
+
+proc WorkerProc mailbox bounded(1) {
+    type State = RevocationPropagationRequest;
+    type Msg = WorkerMsg;
+
+    fn init() -> RevocationPropagationRequest ! [] ~ [] @det {
+        return RevocationPropagationRequest { capability_id: 44, acknowledged_node_one: true, acknowledged_node_two: true };
+    }
+
+    fn step(state: RevocationPropagationRequest, msg: WorkerMsg) -> ProcResult<RevocationPropagationRequest> ! [] ~ [panic] @det {
+        return Continue(RevocationPropagationRequest { capability_id: 44, acknowledged_node_one: true, acknowledged_node_two: true });
+    }
+}
+
+remote worker: RemotePid<Worker> requires Cap<RemoteSpawn<Worker>> artifact ArtifactIdentity;
+protocol WorkerProtocol requires Cap<ProtocolBoundary<Worker>>;
+port WorkerPort protocol WorkerProtocol requires Cap<PortConnect<Worker>>;
+component WorkerComponent exports WorkerPort requires Cap<ComponentExport<Worker>>;
+revocation propagation capability 44 mode full-target.causal-revocation-v1 observed by {NodeOne, NodeTwo};

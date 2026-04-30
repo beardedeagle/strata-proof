@@ -1,0 +1,6 @@
+module full_target_1_remote_reference_forged_local_only_identity;
+
+record Worker;
+record ArtifactIdentity;
+
+remote forged_worker_ref: LocalPid<Worker> requires Cap<RemoteSend<Worker>> artifact ArtifactIdentity;

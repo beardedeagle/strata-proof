@@ -1,0 +1,6 @@
+{
+  "schema_id": "mantle.resource_limit_observability.full-target-3.v1",
+  "mailbox_overflow_rejected": true,
+  "scheduler_non_progress_observed": true,
+  "resource_exhaustion_rejected": true
+}

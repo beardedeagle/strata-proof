@@ -1,0 +1,7 @@
+{
+  "schema_id": "strata.eval.redaction_policy.full-target.v1",
+  "publication_mode": "redacted",
+  "fail_closed": true,
+  "redacted_fields": ["workspace_root", "host_path", "environment_secret"],
+  "reproducibility_requires_raw_evidence": false
+}

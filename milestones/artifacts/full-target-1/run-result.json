@@ -1,0 +1,17 @@
+{
+  "schema_id": "strata.full_target_1.run_result.v1",
+  "milestone": "full-target-1",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.full-target.v1",
+  "checks": {
+    "positive_remote_source_accept_success": true,
+    "positive_boundary_accept_success": true,
+    "remote_send_authority_rejection_success": true,
+    "missing_artifact_identity_rejection_success": true,
+    "forged_local_identity_rejection_success": true,
+    "failure_path_rejection_success": true,
+    "protocol_authority_rejection_success": true,
+    "component_composition_rejection_success": true,
+    "pseudo_statement_rejection_success": true
+  }
+}

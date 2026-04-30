@@ -1,0 +1,6 @@
+{
+  "schema_id": "strata.protocol_manifest.full-target-2.v1",
+  "protocols": ["WorkerProtocol"],
+  "ports": ["WorkerPort:WorkerProtocol"],
+  "protocol_manifest_mismatch_rejected": true
+}

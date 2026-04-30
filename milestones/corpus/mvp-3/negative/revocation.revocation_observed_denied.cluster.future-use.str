@@ -1,0 +1,8 @@
+module mvp_3_revocation_observed_denied_cluster_future_use;
+
+// mvp-3: revocation.revocation_observed_denied.cluster.future-use
+// scenario: use_remote_capability_after_revocation(node_2)
+// expected failure: future-use after cluster-observed revocation
+record RevocationScenario;
+
+fn reject_future_use_after_revocation() -> U64 ! [] ~ [] @nondet;

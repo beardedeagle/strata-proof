@@ -1,0 +1,5 @@
+{
+  "schema_id": "mantle.performance_envelope.full-target-3.v1",
+  "bounded_mailbox_required": true,
+  "resource_exhaustion_rejected": true
+}

@@ -1,0 +1,5 @@
+module full_target_1_component_missing_composition;
+
+protocol WorkerProtocol requires Cap<ProtocolBoundary<WorkerProtocol>>;
+port WorkerPort protocol WorkerProtocol requires Cap<PortConnect<WorkerPort>>;
+component WorkerComponent exports MissingPort requires Cap<ComponentExport<WorkerComponent>>;

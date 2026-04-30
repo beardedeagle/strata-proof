@@ -1,0 +1,7 @@
+{
+  "schema_id": "mantle.partition_profile.full-target-3.v1",
+  "profile": "mantle.partition.per_pair.reconciliation.v1",
+  "silent_timeout_rejected": true,
+  "reconciliation_observed": true,
+  "partition_semantics_without_profile_rejected": true
+}

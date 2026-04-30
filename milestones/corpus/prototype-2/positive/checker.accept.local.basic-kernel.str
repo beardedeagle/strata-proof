@@ -1,0 +1,16 @@
+module kernel;
+
+security ifc;
+
+record WorkerState;
+enum WorkerMsg { Tick, Crash };
+
+fn make_counter(seed: U64) -> U64 ! [alloc] ~ [] @det;
+
+proc Worker mailbox bounded(32) {
+    type State = WorkerState;
+    type Msg = WorkerMsg;
+
+    fn init(cfg: Archive<Result<U64, ProcessId>>) -> WorkerState ! [] ~ [] @det;
+    fn step(state: WorkerState, msg: WorkerMsg) -> ProcResult<WorkerState> ! [send] ~ [panic] @nondet ifc pc <= (internal, validated);
+}

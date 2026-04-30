@@ -1,0 +1,12 @@
+module invalid_kernel;
+
+record WorkerState;
+enum WorkerMsg { Tick };
+
+proc Worker mailbox bounded(8) {
+    type State = WorkerState;
+    type Msg = WorkerMsg;
+
+    fn init() -> WorkerState ! [] ~ [] @det;
+    fn step(state: MissingState, msg: WorkerMsg) -> ProcResult<WorkerState> ! [send] ~ [] @nondet;
+}

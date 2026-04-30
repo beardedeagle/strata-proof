@@ -1,0 +1,12 @@
+{
+  "schema_id": "strata.prototype_2.run_result.v1",
+  "status": "passed",
+  "feature_declaration_schema_id": "strata.feature_declaration.prototype-0.v2",
+  "parser_roundtrip_success": true,
+  "checker_accept_success": true,
+  "runtime_send_spawn_success": true,
+  "runtime_panic_no_replay_success": true,
+  "runtime_supervision_restart_success": true,
+  "negative_parser_rejection_success": true,
+  "negative_checker_rejection_success": true
+}
